@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Adaptación a celulares y computadoras -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Nombre de la página -->
+    <title>COSPACE - Registro</title>
+
+    <!-- CSS principal -->
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+
+<body class="register-page">
+
+    <!-- ENCABEZADO -->
+    <header class="register-header">
+
+        <!-- Nombre del sitio; permite volver a la bienvenida -->
+        <a class="site-header__brand" href="../index.html">
+            COSPACE
+        </a>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="register-main">
+
+        <!-- FORMULARIO DE REGISTRO -->
+        <form class="form-card form" id="registro-form" method="post">
+
+            <!-- Título del formulario -->
+            <h2 class="form__title">
+                Crear cuenta
+            </h2>
+
+
+            <!-- CAMPO DE EMAIL -->
+            <div class="form-field">
+
+                <h3 class="form-label">
+                    <label for="email">Email</label>
+                </h3>
+
+                <input
+                    class="form-input"
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Ingresa tu email"
+                    autocomplete="email"
+                    required
+                >
+
+            </div>
+
+
+            <!-- CAMPO DE NOMBRE -->
+            <div class="form-field">
+
+                <h3 class="form-label">
+                    <label for="nombre">Nombre</label>
+                </h3>
+
+                <input
+                    class="form-input"
+                    type="text"
+                    id="nombre"
+                    name="nombre"
+                    placeholder="Ingresa tu nombre"
+                    autocomplete="name"
+                    required
+                >
+
+            </div>
+
+
+            <!-- CAMPO DE CONTRASEÑA -->
+            <div class="form-field">
+
+                <h3 class="form-label">
+                    <label for="contrasena">Contraseña</label>
+                </h3>
+
+                <input
+                    class="form-input"
+                    type="password"
+                    id="contrasena"
+                    name="contrasena"
+                    placeholder="Crea una contraseña"
+                    autocomplete="new-password"
+                    required
+                >
+
+            </div>
+
+
+            <!-- CAMPO DE CONFIRMACIÓN DE CONTRASEÑA -->
+            <div class="form-field">
+
+                <h3 class="form-label">
+                    <label for="confirmar-contrasena">Confirmar contraseña</label>
+                </h3>
+
+                <input
+                    class="form-input"
+                    type="password"
+                    id="confirmar-contrasena"
+                    name="confirmar-contrasena"
+                    placeholder="Repite tu contraseña"
+                    autocomplete="new-password"
+                    required
+                >
+
+            </div>
+
+
+            <!-- BOTÓN DE REGISTRO -->
+            <div class="form__actions">
+
+                <button class="btn btn--purple" type="submit">
+                    Crear cuenta
+                </button>
+
+            </div>
+
+
+            <!-- ENLACE A INICIO DE SESIÓN -->
+            <p class="form-message">
+                ¿Ya tienes una cuenta?
+                <a href="login.html">Inicia sesión</a>
+            </p>
+
+        </form>
+
+    </main>
+
+</body>
+
+</html>

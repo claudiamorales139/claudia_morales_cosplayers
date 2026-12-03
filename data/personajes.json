@@ -1,0 +1,508 @@
+
+{
+  "personajes": [
+    {
+      "id": 1,
+      "nombre": "Naruto Uzumaki",
+      "obras": ["Naruto", "Naruto Shippuden", "Boruto"],
+      "tipo_obra": "Anime",
+      "imagen": "naruto-portada.jpg",
+      "detalle": {
+        "introduccion": {
+          "historia": "Naruto Uzumaki es un joven ninja de la Aldea Oculta de la Hoja que sueña con convertirse en Hokage, el líder de su aldea. Desde pequeño fue rechazado por los habitantes debido a que lleva sellado en su interior al Zorro de Nueve Colas. A pesar de la soledad y las dificultades, desarrolla una personalidad alegre, perseverante y decidida. Con el tiempo consigue ganarse el respeto de los demás y se convierte en uno de los ninjas más importantes de su generación.",
+          "contexto_motivaciones": "Su principal motivación es ser reconocido y demostrar que puede convertirse en alguien importante. También busca proteger a sus amigos, mantener sus promesas y construir un mundo donde las personas no tengan que sufrir la misma soledad que él experimentó."
+        },
+        "apariencias": [
+          {
+            "id": 1,
+            "nombre": "Primera etapa",
+            "obra": "Naruto",
+            "imagen": "naruto-etapa1.jpg",
+            "descripcion": "Durante su infancia y adolescencia temprana, Naruto es un ninja impulsivo, energético y algo distraído. Su vestimenta destaca por sus colores naranja y azul, además de su característica banda ninja.",
+            "caracteristicas_fisicas": {
+              "rostro": {
+                "imagen": "naruto-rostro-etapa1.jpeg",
+                "descripcion": "Tiene un rostro juvenil y tres marcas similares a bigotes en cada mejilla. Sus ojos son azules y expresivos."
+              },
+              "cabello": {
+                "imagen": "naruto-cabello-etapa1.jpeg",
+                "descripcion": "Cabello rubio, corto y puntiagudo, con mechones desordenados."
+              },
+              "complexion": {
+                "imagen": "naruto-complexion-etapa1.jpg",
+                "descripcion": "Complexión delgada y atlética, propia de un joven que está en constante entrenamiento."
+              }
+            },
+            "vestimenta_accesorios": {
+              "vestimenta": [
+                {
+                  "nombre": "Conjunto naranja y azul",
+                  "imagen": "naruto-ropa-etapa1.jpg",
+                  "descripcion": "Chaqueta naranja con detalles azules y pantalón a juego. Es una de sus prendas más reconocibles."
+                }
+              ],
+              "accesorios": [
+                {
+                  "nombre": "Banda ninja de Konoha",
+                  "imagen": "naruto-banda.jpg",
+                  "descripcion": "Protector de frente con una placa metálica grabada con el símbolo de la Aldea Oculta de la Hoja."
+                }
+              ]
+            },
+            "personalidad_comportamiento": "Es extrovertido, impulsivo, competitivo y persistente. Suele actuar antes de pensar, pero demuestra una gran empatía hacia quienes atraviesan situaciones difíciles.",
+            "interpretacion": "Para representarlo, conviene transmitir energía y entusiasmo. Sus gestos suelen ser exagerados, con sonrisas amplias, expresiones decididas y posturas dinámicas.",
+            "expresiones": [
+              {
+                "nombre": "Sonrisa característica",
+                "imagen": "naruto-sonrisa.jpg",
+                "descripcion": "Una sonrisa amplia y despreocupada que refleja su optimismo."
+              },
+              {
+                "nombre": "Expresión decidida",
+                "imagen": "naruto-determinado.jpeg",
+                "descripcion": "Mirada firme y cejas ligeramente inclinadas, como cuando se prepara para luchar."
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "nombre": "Etapa Shippuden",
+            "obra": "Naruto Shippuden",
+            "imagen": "naruto-etapa2.jpg.avif",
+            "descripcion": "Después de entrenar durante varios años, Naruto regresa a la aldea con mayor experiencia y habilidades. Su apariencia conserva los colores característicos, pero su vestimenta presenta cambios y detalles más definidos.",
+            "caracteristicas_fisicas": {
+              "rostro": {
+                "imagen": "naruto-rostro-etapa2.jpeg",
+                "descripcion": "Su rostro conserva las marcas en las mejillas, pero presenta facciones más maduras y una expresión generalmente más segura."
+              },
+              "cabello": {
+                "imagen": "naruto-cabello-etapa2.jpeg",
+                "descripcion": "Mantiene su cabello rubio y puntiagudo, con una apariencia ligeramente más definida."
+              },
+              "complexion": {
+                "imagen": "naruto-complexion-etapa2.jpg",
+                "descripcion": "Presenta una complexión más desarrollada y atlética debido a sus años de entrenamiento."
+              }
+            },
+            "vestimenta_accesorios": {
+              "vestimenta": [
+                {
+                  "nombre": "Traje de Shippuden",
+                  "imagen": "naruto-ropa-etapa2.jpeg",
+                  "descripcion": "Chaqueta naranja con partes superiores e inferiores en tonos negros y detalles azules."
+                }
+              ],
+              "accesorios": [
+                {
+                  "nombre": "Banda ninja",
+                  "imagen": "naruto-banda.jpeg",
+                  "descripcion": "Protector metálico de Konoha que continúa utilizando como símbolo de pertenencia a su aldea."
+                }
+              ]
+            },
+            "personalidad_comportamiento": "Continúa siendo entusiasta y persistente, pero demuestra mayor madurez, responsabilidad y comprensión de los demás.",
+            "interpretacion": "Sus posturas combinan seguridad y dinamismo. Puede representarse con una mirada decidida, los puños cerrados o una sonrisa confiada.",
+            "expresiones": [
+              {
+                "nombre": "Sonrisa confiada",
+                "imagen": "naruto-sonrisa-shippuden.jpg",
+                "descripcion": "Una sonrisa segura que demuestra su confianza y entusiasmo."
+              },
+              {
+                "nombre": "Mirada de concentración",
+                "imagen": "naruto-concentrado.jpg",
+                "descripcion": "Expresión seria y mirada fija, especialmente durante los combates."
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "nombre": "Etapa adulta",
+            "obra": "Boruto",
+            "imagen": "naruto-etapa3.jpg",
+            "descripcion": "En su etapa adulta, Naruto se convierte en el Séptimo Hokage. Su apariencia refleja una vida de responsabilidades, liderazgo y protección de la aldea.",
+            "caracteristicas_fisicas": {
+              "rostro": {
+                "imagen": "naruto-rostro-etapa3.jpg",
+                "descripcion": "Presenta facciones adultas y conserva las marcas características en sus mejillas."
+              },
+              "cabello": {
+                "imagen": "naruto-cabello-etapa3.jpeg",
+                "descripcion": "Su cabello rubio es más corto y presenta una forma menos puntiaguda."
+              },
+              "complexion": {
+                "imagen": "naruto-complexion-etapa3.jpg",
+                "descripcion": "Tiene una complexión adulta y atlética, aunque su vida como Hokage implica una rutina diferente a la de sus años como ninja joven."
+              }
+            },
+            "vestimenta_accesorios": {
+              "vestimenta": [
+                {
+                  "nombre": "Traje de Hokage",
+                  "imagen": "naruto-ropa-etapa3.jpg",
+                  "descripcion": "Viste una chaqueta naranja y negra, acompañada de prendas más sobrias que reflejan su posición como líder."
+                }
+              ],
+              "accesorios": [
+                {
+                  "nombre": "Capa de Hokage",
+                  "imagen": "naruto-capa-hokage.jpeg",
+                  "descripcion": "Capa blanca con detalles rojos que identifica al Hokage."
+                }
+              ]
+            },
+            "personalidad_comportamiento": "Es responsable, protector y paciente. Aunque mantiene su espíritu optimista, debe equilibrar sus responsabilidades familiares y su trabajo como Hokage.",
+            "interpretacion": "Su representación debe transmitir autoridad y tranquilidad. Las posturas son más controladas y sus expresiones reflejan serenidad y determinación.",
+            "expresiones": [
+              {
+                "nombre": "Sonrisa tranquila",
+                "imagen": "naruto-sonrisa-adulto.jpeg",
+                "descripcion": "Expresión amable y serena que refleja su madurez."
+              },
+              {
+                "nombre": "Mirada de Hokage",
+                "imagen": "naruto-mirada-hokage.jpg",
+                "descripcion": "Mirada firme y responsable, propia de alguien que protege a toda una aldea."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "nombre": "Sasuke Uchiha",
+      "obras": ["Naruto", "Naruto Shippuden", "Boruto"],
+      "tipo_obra": "Anime",
+      "imagen": "sasuke-portada.jpg",
+      "detalle": {
+        "introduccion": {
+          "historia": "Sasuke Uchiha pertenece al prestigioso clan Uchiha. Tras presenciar la destrucción de su familia a manos de su hermano Itachi, dedica su vida a obtener poder para vengarse. Su búsqueda de fuerza lo lleva a alejarse de sus compañeros y tomar decisiones que afectan profundamente sus relaciones.",
+          "contexto_motivaciones": "Su motivación inicial es vengar a su familia. Posteriormente, su visión del mundo cambia y comienza a buscar una forma propia de comprender la justicia, el poder y la protección de las personas."
+        },
+        "apariencias": [
+          {
+            "id": 1,
+            "nombre": "Primera etapa",
+            "obra": "Naruto",
+            "imagen": "sasuke-etapa1.jpeg",
+            "descripcion": "Durante su infancia y adolescencia temprana, Sasuke es un ninja reservado y competitivo. Su apariencia es sencilla y utiliza prendas oscuras con detalles azules.",
+            "caracteristicas_fisicas": {
+              "rostro": {
+                "imagen": "sasuke-rostro-etapa1.png",
+                "descripcion": "Rostro juvenil, ojos oscuros y facciones finas."
+              },
+              "cabello": {
+                "imagen": "sasuke-cabello-etapa1.jpeg",
+                "descripcion": "Cabello negro, corto y puntiagudo, con mechones que enmarcan su rostro."
+              },
+              "complexion": {
+                "imagen": "sasuke-complexion-etapa1.jpg",
+                "descripcion": "Complexión delgada y atlética."
+              }
+            },
+            "vestimenta_accesorios": {
+              "vestimenta": [
+                {
+                  "nombre": "Conjunto azul",
+                  "imagen": "sasuke-ropa-etapa1.jpg",
+                  "descripcion": "Camisa azul de cuello alto y pantalón corto blanco durante parte de esta etapa."
+                }
+              ],
+              "accesorios": [
+                {
+                  "nombre": "Banda ninja",
+                  "imagen": "sasuke-banda.jpeg",
+                  "descripcion": "Protector de frente con el símbolo de Konoha."
+                }
+              ]
+            },
+            "personalidad_comportamiento": "Es serio, orgulloso, reservado y competitivo. Tiene dificultades para expresar sus sentimientos y suele mantener distancia con los demás.",
+            "interpretacion": "Conviene utilizar expresiones contenidas, miradas intensas y posturas seguras. Su lenguaje corporal suele ser reservado.",
+            "expresiones": [
+              {
+                "nombre": "Mirada seria",
+                "imagen": "sasuke-serio.png",
+                "descripcion": "Expresión neutral y mirada directa, característica de su personalidad reservada."
+              },
+              {
+                "nombre": "Expresión de concentración",
+                "imagen": "sasuke-concentrado.jpeg",
+                "descripcion": "Cejas ligeramente fruncidas y mirada enfocada."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "nombre": "Sakura Haruno",
+      "obras": ["Naruto", "Naruto Shippuden", "Boruto"],
+      "tipo_obra": "Anime",
+      "imagen": "sakura-portada.jpg",
+      "detalle": {
+        "introduccion": {
+          "historia": "Sakura Haruno es una kunoichi de la Aldea Oculta de la Hoja y compañera de equipo de Naruto y Sasuke. Al comienzo de la historia, tiene poca experiencia en combate, pero desarrolla sus habilidades gracias al entrenamiento con Tsunade. Con el tiempo se convierte en una ninja médica excepcional y una combatiente muy poderosa.",
+          "contexto_motivaciones": "Busca fortalecerse para dejar de depender de sus compañeros y poder protegerlos. También está motivada por su deseo de ayudar a las personas y convertirse en una ninja capaz de enfrentar situaciones difíciles."
+        },
+        "apariencias": [
+          {
+            "id": 1,
+            "nombre": "Primera etapa",
+            "obra": "Naruto",
+            "imagen": "sakura-etapa1.jpg",
+            "descripcion": "Sakura es una joven estudiante ninja cuya apariencia destaca por su cabello rosado y su vestimenta roja.",
+            "caracteristicas_fisicas": {
+              "rostro": {
+                "imagen": "sakura-rostro-etapa1.jpg",
+                "descripcion": "Rostro juvenil, ojos verdes y facciones delicadas."
+              },
+              "cabello": {
+                "imagen": "sakura-cabello-etapa1.jpg",
+                "descripcion": "Cabello rosado, liso y corto, con mechones que enmarcan el rostro."
+              },
+              "complexion": {
+                "imagen": "sakura-complexion-etapa1.jpg",
+                "descripcion": "Complexión delgada y juvenil."
+              }
+            },
+            "vestimenta_accesorios": {
+              "vestimenta": [
+                {
+                  "nombre": "Vestido rojo",
+                  "imagen": "sakura-ropa-etapa1.jpg",
+                  "descripcion": "Vestido rojo sin mangas con detalles blancos y pantalones cortos debajo."
+                }
+              ],
+              "accesorios": [
+                {
+                  "nombre": "Banda ninja",
+                  "imagen": "sakura-banda.jpg",
+                  "descripcion": "Protector de frente con el símbolo de Konoha, que utiliza como accesorio."
+                }
+              ]
+            },
+            "personalidad_comportamiento": "Es inteligente, sensible y determinada, aunque inicialmente puede ser insegura y depender emocionalmente de sus compañeros.",
+            "interpretacion": "Se puede representar mediante expresiones vivaces y gestos que alternan entre dulzura, preocupación y determinación.",
+            "expresiones": [
+              {
+                "nombre": "Sonrisa amable",
+                "imagen": "sakura-sonrisa.jpg",
+                "descripcion": "Sonrisa suave que transmite cercanía."
+              },
+              {
+                "nombre": "Expresión molesta",
+                "imagen": "sakura-molesta.jpg",
+                "descripcion": "Cejas inclinadas y mirada intensa cuando se irrita."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "nombre": "Yuji Itadori",
+      "obras": ["Jujutsu Kaisen"],
+      "tipo_obra": "Anime",
+      "imagen": "yuji-portada.jpg",
+      "detalle": {
+        "introduccion": {
+          "historia": "Yuji Itadori es un estudiante de secundaria con una capacidad física extraordinaria. Su vida cambia cuando ingiere un objeto maldito: uno de los dedos de Ryomen Sukuna. A partir de ese momento se convierte en el recipiente de una poderosa maldición y comienza a estudiar en la Escuela Técnica de Hechicería de Tokio.",
+          "contexto_motivaciones": "Busca ayudar a las personas y evitar que mueran de manera injusta. Su motivación está relacionada con las últimas palabras de su abuelo y con su deseo de que las personas puedan tener una muerte digna."
+        },
+        "apariencias": [
+          {
+            "id": 1,
+            "nombre": "Estudiante de hechicería",
+            "obra": "Jujutsu Kaisen",
+            "imagen": "yuji-estudiante.jpg",
+            "descripcion": "Yuji utiliza el uniforme de la escuela de hechicería y mantiene una apariencia juvenil, deportiva y desenfadada.",
+            "caracteristicas_fisicas": {
+              "rostro": {
+                "imagen": "yuji-rostro.jpg",
+                "descripcion": "Rostro juvenil, ojos marrones y facciones expresivas."
+              },
+              "cabello": {
+                "imagen": "yuji-cabello.jpg",
+                "descripcion": "Cabello corto de color rosado, con una parte más oscura en la zona inferior."
+              },
+              "complexion": {
+                "imagen": "yuji-complexion.jpg",
+                "descripcion": "Complexión atlética y musculosa, producto de su extraordinaria condición física."
+              }
+            },
+            "vestimenta_accesorios": {
+              "vestimenta": [
+                {
+                  "nombre": "Uniforme de hechicería",
+                  "imagen": "yuji-uniforme.jpg",
+                  "descripcion": "Chaqueta oscura con cuello alto y detalles rojos, acompañada de pantalones oscuros."
+                }
+              ],
+              "accesorios": [
+                {
+                  "nombre": "Calzado deportivo",
+                  "imagen": "yuji-calzado.jpg",
+                  "descripcion": "Zapatillas deportivas utilizadas como parte de su vestimenta habitual."
+                }
+              ]
+            },
+            "personalidad_comportamiento": "Es amable, sociable, impulsivo y optimista. Tiene un fuerte sentido de justicia y demuestra preocupación por el bienestar de los demás.",
+            "interpretacion": "Su representación debe transmitir energía y cercanía. Son características las sonrisas amplias, las posturas dinámicas y los gestos espontáneos.",
+            "expresiones": [
+              {
+                "nombre": "Sonrisa alegre",
+                "imagen": "yuji-sonrisa.jpg",
+                "descripcion": "Sonrisa amplia que refleja su carácter amigable."
+              },
+              {
+                "nombre": "Mirada determinada",
+                "imagen": "yuji-determinado.jpg",
+                "descripcion": "Expresión seria que aparece cuando debe enfrentar una maldición."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "nombre": "Megumi Fushiguro",
+      "obras": ["Jujutsu Kaisen"],
+      "tipo_obra": "Anime",
+      "imagen": "megumi-portada.jpg",
+      "detalle": {
+        "introduccion": {
+          "historia": "Megumi Fushiguro es un estudiante de primer año de la Escuela Técnica de Hechicería de Tokio. Es un hechicero que utiliza la Técnica de las Diez Sombras, mediante la cual invoca criaturas conocidas como shikigami. Su historia está relacionada con el clan Zenin y con las decisiones que toma para proteger a determinadas personas.",
+          "contexto_motivaciones": "Su principal motivación es proteger a las personas que considera buenas, incluso si debe ponerse en peligro. Tiene una visión personal de la justicia y no busca reconocimiento por sus habilidades."
+        },
+        "apariencias": [
+          {
+            "id": 1,
+            "nombre": "Estudiante de hechicería",
+            "obra": "Jujutsu Kaisen",
+            "imagen": "megumi-estudiante.jpg",
+            "descripcion": "Megumi utiliza el uniforme oscuro de la escuela de hechicería. Su apariencia es sobria y combina con su personalidad reservada.",
+            "caracteristicas_fisicas": {
+              "rostro": {
+                "imagen": "megumi-rostro.jpg",
+                "descripcion": "Rostro juvenil, ojos oscuros y expresión habitualmente seria."
+              },
+              "cabello": {
+                "imagen": "megumi-cabello.jpg",
+                "descripcion": "Cabello negro, corto y puntiagudo, con mechones levantados."
+              },
+              "complexion": {
+                "imagen": "megumi-complexion.jpg",
+                "descripcion": "Complexión delgada y atlética."
+              }
+            },
+            "vestimenta_accesorios": {
+              "vestimenta": [
+                {
+                  "nombre": "Uniforme de hechicería",
+                  "imagen": "megumi-uniforme.jpg",
+                  "descripcion": "Chaqueta oscura de cuello alto y pantalones a juego."
+                }
+              ],
+              "accesorios": [
+                {
+                  "nombre": "Calzado escolar",
+                  "imagen": "megumi-calzado.jpg",
+                  "descripcion": "Calzado oscuro que complementa su uniforme."
+                }
+              ]
+            },
+            "personalidad_comportamiento": "Es reservado, serio, inteligente y observador. Aunque puede parecer distante, demuestra un fuerte sentido de responsabilidad y preocupación por sus compañeros.",
+            "interpretacion": "Se recomienda utilizar posturas discretas, expresiones serias y gestos controlados. Su lenguaje corporal suele ser reservado.",
+            "expresiones": [
+              {
+                "nombre": "Mirada seria",
+                "imagen": "megumi-serio.jpg",
+                "descripcion": "Expresión neutral y mirada directa."
+              },
+              {
+                "nombre": "Expresión concentrada",
+                "imagen": "megumi-concentrado.jpg",
+                "descripcion": "Mirada enfocada que refleja su atención durante el combate."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "nombre": "Satoru Gojo",
+      "obras": ["Jujutsu Kaisen"],
+      "tipo_obra": "Anime",
+      "imagen": "gojo-portada.jpg",
+      "detalle": {
+        "introduccion": {
+          "historia": "Satoru Gojo es un hechicero de grado especial y profesor de la Escuela Técnica de Hechicería de Tokio. Es considerado uno de los hechiceros más poderosos de su época gracias a sus habilidades heredadas y su dominio de las técnicas malditas. Su personalidad despreocupada contrasta con la enorme responsabilidad que tiene dentro del mundo de la hechicería.",
+          "contexto_motivaciones": "Busca transformar el mundo de la hechicería formando una nueva generación de estudiantes capaces de cambiar sus estructuras. También desea proteger a sus alumnos y evitar que atraviesen las mismas dificultades que él."
+        },
+        "apariencias": [
+          {
+            "id": 1,
+            "nombre": "Profesor de hechicería",
+            "obra": "Jujutsu Kaisen",
+            "imagen": "gojo-profesor.jpg",
+            "descripcion": "Gojo utiliza una vestimenta oscura de cuello alto y suele cubrir sus ojos con una venda o gafas oscuras. Su apariencia combina elegancia y una actitud despreocupada.",
+            "caracteristicas_fisicas": {
+              "rostro": {
+                "imagen": "gojo-rostro.jpg",
+                "descripcion": "Rostro de facciones definidas, piel clara y ojos azules muy llamativos."
+              },
+              "cabello": {
+                "imagen": "gojo-cabello.jpg",
+                "descripcion": "Cabello blanco, corto y levantado en mechones puntiagudos."
+              },
+              "complexion": {
+                "imagen": "gojo-complexion.jpg",
+                "descripcion": "Complexión alta, delgada y atlética."
+              }
+            },
+            "vestimenta_accesorios": {
+              "vestimenta": [
+                {
+                  "nombre": "Uniforme oscuro",
+                  "imagen": "gojo-uniforme.jpg",
+                  "descripcion": "Conjunto negro de cuello alto, sencillo y ajustado."
+                }
+              ],
+              "accesorios": [
+                {
+                  "nombre": "Venda negra",
+                  "imagen": "gojo-venda.jpg",
+                  "descripcion": "Venda oscura que utiliza para cubrir sus ojos."
+                },
+                {
+                  "nombre": "Gafas oscuras",
+                  "imagen": "gojo-gafas.jpg",
+                  "descripcion": "Gafas negras que también utiliza para cubrir sus ojos."
+                }
+              ]
+            },
+            "personalidad_comportamiento": "Es confiado, bromista, despreocupado y provocador. Sin embargo, es inteligente, estratégico y muy protector con sus estudiantes.",
+            "interpretacion": "Su representación combina una actitud relajada con una gran seguridad. Puede utilizarse una sonrisa amplia, poses despreocupadas y gestos juguetones.",
+            "expresiones": [
+              {
+                "nombre": "Sonrisa característica",
+                "imagen": "gojo-sonrisa.jpg",
+                "descripcion": "Sonrisa amplia y confiada que refleja su personalidad."
+              },
+              {
+                "nombre": "Mirada descubierta",
+                "imagen": "gojo-ojos.jpg",
+                "descripcion": "Expresión intensa que permite destacar sus característicos ojos azules."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

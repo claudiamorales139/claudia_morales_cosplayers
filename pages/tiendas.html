@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiendas y Cosmakers | COSPACE</title>
+
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+
+<body class="home-page tutoriales-page">
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <div class="home-header__left">
+
+            <button
+                class="menu-toggle"
+                type="button"
+                aria-label="Abrir menú de navegación"
+                aria-expanded="false"
+                aria-controls="menu-principal"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <a class="site-header__brand" href="inicio.html">
+                COSPACE
+            </a>
+
+        </div>
+
+        <nav class="menu-panel" id="menu-principal"
+            aria-label="Menú principal" hidden>
+
+            <a class="menu-panel__home" href="inicio.html">
+                Inicio
+            </a>
+
+            <div class="menu-panel__categories">
+
+                <p class="menu-panel__heading">Categorías</p>
+
+                <a class="menu-link menu-link--tutoriales" href="tutoriales.html">
+                    Tutoriales
+                </a>
+
+                <a class="menu-link menu-link--personajes" href="personajes.html">
+                    Personajes
+                </a>
+
+                <a class="menu-link menu-link--tiendas" href="tiendas.html">
+                    Tiendas y Cosmakers
+                </a>
+
+            </div>
+
+        </nav>
+
+        <div class="home-header__profile">
+
+            <a class="icon-button" href="perfil.html" aria-label="Mi perfil">
+                <img src="../assets/icons/circle-user-round.svg" alt="">
+            </a>
+
+            <button class="icon-button" type="button" aria-label="Abrir menú de perfil">
+                <img src="../assets/icons/chevron-down.svg" alt="">
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- Contenido principal -->
+    <main class="tutoriales-main">
+
+        <!-- Presentación -->
+        <section class="tutoriales-intro">
+
+            <h3>Tiendas y Cosmakers</h3>
+
+            <p>
+                Encuentra tiendas, materiales y especialistas para hacer realidad tus proyectos de cosplay
+            </p>
+
+        </section>
+
+
+        <!-- Búsqueda y filtros -->
+        <section class="tutoriales-tools">
+
+            <!-- Buscador -->
+            <div class="tutoriales-search">
+
+                <h4>Buscar por nombre</h4>
+
+                <div class="tutoriales-search__field">
+
+                    <img src="../assets/icons/search.svg" alt="">
+
+                    <input
+                        type="search"
+                        id="buscar-tutorial"
+                        placeholder="Buscar"
+                        aria-label="Buscar tutoriales"
+                    >
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- Tiendas y cosmakers -->
+         <section class="personajes-section">
+
+            <div class="personajes-section__header">
+
+                <h4>Todos los establecimientos</h4>
+
+                <span>A–Z</span>
+
+            </div>
+
+            <!-- Aquí JavaScript insertará las tarjetas -->
+            <div
+                class="personajes-grid"
+                id="personajes-lista">
+            </div>
+
+            <!-- Mensaje sin resultados -->
+            <p
+                class="personajes-empty"
+                id="personajes-vacios"
+                hidden>
+
+                No se encontraron personajes.
+
+            </p>
+
+            <!-- Mensaje de error -->
+            <p
+                class="personajes-empty"
+                id="personajes-error"
+                hidden>
+
+                No se pudieron cargar los personajes.
+
+            </p>
+
+            <!-- PAGINACIÓN -->
+            <nav
+                class="personajes-pagination"
+                id="personajes-paginacion"
+                aria-label="Paginación de personajes">
+            </nav>
+
+        </section>
+
+
+        <template id="evento-template">
+            <article class="event-card">
+
+                <div class="event-card__image-container">
+                    <img class="event-card__image" src="" alt="">
+                </div>
+
+                <div class="event-card__content">
+
+                    <h3 class="event-card__title"></h3>
+
+                    <p class="event-card__details"></p>
+                    <p class="event-card__description"></p>
+
+                    <a class="btn btn--purple event-card__more" href="#">
+                        Más información
+                        <img src="../assets/icons/circle-arrow-right.svg" alt="">
+                    </a>
+
+                </div>
+            </article>
+        </template>
+
+    </main>
+
+
+    <script src="../js/menu.js"></script>
+    <script src="../js/tutoriales.js"></script>
+
+
+
+</body>
+</html>

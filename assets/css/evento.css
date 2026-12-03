@@ -1,0 +1,689 @@
+/* ========================================
+   PÁGINA DE DETALLE DE EVENTO
+======================================== */
+
+.event-page {
+    min-height: 100vh;
+    background-color: var(--color-morado-oscuro);
+    color: var(--color-claro);
+}
+
+.event-main {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xl);
+
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto;
+    padding: var(--space-xl) var(--page-padding) var(--space-2xl);
+}
+
+.event-back {
+    align-self: flex-start;
+    gap: var(--space-sm);
+}
+
+.event-back img {
+    width: 18px;
+    height: 18px;
+
+    transform: rotate(180deg);
+    filter: brightness(0) invert(1);
+}
+
+.event-detail {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2xl);
+
+    width: 100%;
+}
+
+
+/* ========================================
+   IMAGEN Y TÍTULO
+======================================== */
+
+.event-hero {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+}
+
+.event-hero__image-container {
+    width: 100%;
+    height: auto;
+
+    overflow: hidden;
+    border-radius: 20px;
+
+    background-color: transparent;
+}
+
+.event-hero__image {
+    display: block;
+    width: 100%;
+    height: auto;
+
+    object-fit: initial;
+}
+
+.event-hero__title {
+    color: var(--color-claro);
+
+    font-size: var(--size-h1);
+    line-height: 1.2;
+}
+
+
+/* ========================================
+   INFORMACIÓN PRINCIPAL
+======================================== */
+
+.event-overview {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(320px, .9fr);
+
+    gap: var(--space-2xl);
+    align-items: stretch;
+
+    padding: var(--space-xl) 0;
+
+    border-top: 1px solid rgba(251, 245, 252, .25);
+    border-bottom: 1px solid rgba(251, 245, 252, .25);
+}
+
+.event-overview__description {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.event-overview h2,
+.event-section > h2 {
+    color: var(--color-claro);
+
+    font-family: var(--font-heading);
+    font-size: var(--size-h2);
+    font-weight: 600;
+}
+
+.event-overview__description p {
+    max-width: 600px;
+    line-height: 1.7;
+}
+
+.event-overview__facts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: var(--space-md);
+}
+
+.event-fact {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: var(--space-xs);
+
+    min-width: 0;
+    padding: var(--space-lg);
+
+    border-radius: 16px;
+
+    background-color: var(--color-amarillo);
+    color: var(--color-morado-oscuro);
+}
+
+.event-fact__label {
+    font-family: var(--font-heading);
+    font-size: var(--size-small);
+    font-weight: 600;
+}
+
+.event-fact p {
+    font-size: var(--size-body);
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.event-fact--organizer {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-rows: auto auto;
+    align-items: center;
+    column-gap: 12px;
+    row-gap: 4px;
+}
+
+.event-fact--organizer .event-fact__label {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.event-fact--organizer p {
+    grid-column: 1;
+    grid-row: 2;
+    margin: 0;
+}
+
+
+/* REDES SOCIALES */
+
+
+.event-socials {
+    grid-column: 2;
+    grid-row: 1 / 3;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: 0;
+}
+
+.event-social {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--color-morado);
+    border-radius: 10px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.event-social__image {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+}
+
+.event-social:hover {
+    background-color: var(--color-morado-oscuro);
+    transform: translateY(-2px);
+}
+
+.event-socials[hidden] {
+    display: none;
+}
+
+
+/* ========================================
+   SECCIONES GENERALES
+======================================== */
+
+.event-section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+}
+
+
+/* ========================================
+   UBICACIÓN
+======================================== */
+
+.event-location__content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+
+    align-items: center;
+    gap: var(--space-xl);
+}
+
+.event-location__information {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: var(--space-md);
+}
+
+.event-location__information h3 {
+    color: var(--color-claro);
+
+    font-family: var(--font-heading);
+    font-size: var(--size-h3);
+    font-weight: 600;
+}
+
+.event-location__information p {
+    line-height: 1.65;
+}
+
+.event-location__city {
+    font-weight: 600;
+}
+
+.event-location__map {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 260px;
+
+    overflow: hidden;
+    border-radius: 16px;
+    background-color: transparent;
+}
+
+.event-location__map img {
+    display: block;
+    width: 100%;
+    height: 260px;
+
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* ========================================
+   ACTIVIDADES Y CRONOGRAMA
+======================================== */
+
+.event-program-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: var(--space-xl);
+    align-items: start;
+}
+
+.event-panel {
+    min-width: 0;
+    padding: var(--space-xl);
+
+    border: 1px solid rgba(251, 245, 252, .18);
+    border-radius: 20px;
+
+    background-color: rgba(119, 42, 140, .2);
+}
+
+.event-list,
+.event-schedule {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.event-activity,
+.event-schedule__item {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+
+    padding-bottom: var(--space-md);
+
+    border-bottom: 1px solid rgba(251, 245, 252, .18);
+}
+
+.event-activity:last-child,
+.event-schedule__item:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.event-activity h3,
+.event-schedule__title {
+    color: var(--color-claro);
+
+    font-family: var(--font-heading);
+    font-size: var(--size-h4);
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.event-activity p,
+.event-schedule__item p {
+    color: var(--color-claro);
+
+    font-size: var(--size-small);
+    line-height: 1.6;
+}
+
+
+/* HORARIOS */
+
+.event-schedule__time {
+    color: var(--color-claro);
+
+    font-size: var(--size-small);
+    font-weight: 600;
+
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* RESALTAR ACTIVIDADES DE COSPLAY */
+
+.event-schedule__item--cosplay {
+    padding: var(--space-md);
+
+    border: 1px solid var(--color-amarillo);
+    border-radius: 12px;
+
+    background-color: rgba(255, 227, 71, .08);
+}
+
+.event-schedule__item--cosplay .event-schedule__time,
+.event-schedule__item--cosplay .event-schedule__title {
+    color: var(--color-amarillo);
+}
+
+.event-schedule__item--cosplay .event-schedule__title {
+    font-weight: 600;
+}
+
+
+/* ========================================
+   PARTICIPACIÓN
+======================================== */
+
+.event-participation {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-lg);
+}
+
+
+/* Etiqueta amarilla de concursos */
+
+.event-participation__label {
+    display: inline-flex;
+    align-items: center;
+
+    width: fit-content;
+
+    padding: 8px 16px;
+
+    border-radius: 999px;
+
+    background-color: var(--color-amarillo);
+    color: var(--color-morado-oscuro);
+
+    font-family: var(--font-heading);
+    font-size: var(--size-small);
+    font-weight: 600;
+}
+
+
+/* TARJETAS DE CONCURSOS */
+
+.event-contests {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: var(--space-lg);
+    align-items: start;
+
+    width: 100%;
+}
+
+.event-contest {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: var(--space-md);
+
+    min-width: 0;
+    padding: var(--space-xl);
+
+    border: 1px solid var(--color-amarillo);
+    border-radius: 18px;
+
+    background-color: rgba(119, 42, 140, .2);
+}
+
+.event-contest__title {
+    color: var(--color-claro);
+
+    font-family: var(--font-heading);
+    font-size: var(--size-h3);
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.event-contest__subtitle {
+    color: var(--color-amarillo);
+    font-weight: 600;
+}
+
+.event-contest__description {
+    color: var(--color-claro);
+    line-height: 1.6;
+}
+
+.event-contest__meta {
+    color: var(--color-claro);
+
+    font-size: var(--size-small);
+    line-height: 1.6;
+}
+
+
+/* ========================================
+   DETALLES DESPLEGABLES
+======================================== */
+
+.event-contest__details {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    margin-top: var(--space-xs);
+}
+
+
+/* Botón para abrir los detalles */
+
+.event-contest__details summary {
+    width: fit-content;
+
+    color: var(--color-amarillo);
+
+    font-family: var(--font-heading);
+    font-size: var(--size-small);
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.event-contest__details summary:hover {
+    text-decoration: underline;
+}
+
+
+/* Contenido desplegado */
+
+.event-contest__details[open] {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+
+    padding-top: var(--space-md);
+}
+
+
+/* Grupos de información */
+
+.event-contest__group {
+    display: flex;
+    flex-direction: column;
+
+    gap: var(--space-sm);
+    width: 100%;
+}
+
+.event-contest__group h4 {
+    color: var(--color-amarillo);
+
+    font-family: var(--font-heading);
+    font-size: var(--size-body);
+    font-weight: 600;
+}
+
+.event-contest__group p {
+    color: var(--color-claro);
+    line-height: 1.6;
+}
+
+.event-contest__group ul {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+
+    padding-left: 20px;
+
+    color: var(--color-claro);
+}
+
+.event-contest__group li {
+    line-height: 1.55;
+}
+
+.event-contest__regulation {
+    margin-top: var(--space-sm);
+}
+
+
+/* ========================================
+   MENSAJE DE ERROR
+======================================== */
+
+.event-message {
+    padding: var(--space-xl);
+
+    color: var(--color-claro);
+    text-align: center;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+
+
+/* ========================================
+   ADAPTACIÓN PARA CELULARES
+======================================== */
+
+@media (max-width: 600px) {
+
+    .event-page .site-header {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .event-main {
+        gap: var(--space-lg);
+        padding-top: var(--space-sm);
+    }
+
+    .event-detail {
+        gap: var(--space-xl);
+    }
+
+    .event-hero {
+        gap: var(--space-md);
+    }
+
+    .event-hero__image-container {
+        border-radius: 14px;
+    }
+
+    .event-hero__title {
+        font-size: 32px;
+    }
+
+    /* Información principal */
+    .event-overview {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-lg);
+        padding: var(--space-lg) 0;
+    }
+
+    .event-overview h2,
+    .event-section > h2 {
+        font-size: 26px;
+    }
+
+    .event-overview__facts {
+        order: 1;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: var(--space-md);
+    }
+
+    .event-overview__description {
+        order: 2;
+    }
+
+    /* Organizador */
+    .event-fact--organizer {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--space-xs);
+    }
+
+    .event-fact--organizer p {
+        margin: 0;
+    }
+
+    .event-socials {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-left: 0;
+        margin-top: var(--space-sm);
+    }
+
+    /* Ubicación */
+    .event-location__content {
+        grid-template-columns: 1fr;
+        gap: var(--space-xl);
+    }
+
+    .event-location__information {
+        gap: var(--space-lg);
+    }
+
+    .event-location__map {
+        height: 220px;
+    }
+
+    .event-location__map img {
+        height: 100%;
+    }
+
+    /* Actividades y cronograma */
+    .event-program-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-lg);
+    }
+
+    .event-panel {
+        padding: var(--space-lg);
+    }
+
+    /* Concursos */
+    .event-contests {
+        grid-template-columns: 1fr;
+    }
+
+    .event-contest {
+        padding: var(--space-lg);
+    }
+
+    .event-back {
+        font-size: 14px;
+    }
+
+}

@@ -1,0 +1,302 @@
+
+{
+    "eventos": [
+        {
+            "id": "feria-anime-navidena-2026",
+            "nombre": "Feria Anime Navideña 2026",
+            "imagen": "feria-anime-navidena-2026.jpeg",
+
+            "fecha": "2026-12-20",
+
+            "horario": {
+                "inicio": "11:00",
+                "fin": "20:00"
+            },
+
+            "lugar": {
+                "nombre": "Coliseo Don Bosco",
+                "ciudad": "La Paz",
+                "direccion": "Esquina de la calle Tiahuanacu y Federico Suazo, a una cuadra de la avenida 16 de Julio (El Prado). El acceso desde El Prado es por gradas.",
+                "mapa": "https://maps.app.goo.gl/SYMCtv2XfTiMAyoH8",
+                "croquis": "croquis-coliseo-don-bosco.jpeg"
+            },
+
+            "descripcion": "Feria anime navideña con concursos, videojuegos, música, stands, premios y actividades para los fans del anime y cosplay.",
+
+            "actividades": [
+                {
+                    "nombre": "Feria de stands",
+                    "descripcion": "Espacios de venta de productos relacionados con anime y cultura geek."
+                },
+                {
+                    "nombre": "Videojuegos",
+                    "descripcion": "Actividades y entretenimiento con videojuegos."
+                },
+                {
+                    "nombre": "Patio de comidas",
+                    "descripcion": "Espacio para disfrutar de alimentos durante el evento."
+                },
+                {
+                    "nombre": "Chocolatada navideña",
+                    "descripcion": "Chocolatada con panetón organizada por Anime Kai y ADO Bolivia."
+                },
+                {
+                    "nombre": "Concursos y sorteos",
+                    "descripcion": "Juegos, trivias, subastas y premios para los asistentes."
+                },
+                {
+                    "nombre": "Concierto anime",
+                    "descripcion": "Presentación musical para cantar canciones de anime."
+                }
+            ],
+
+            "programa": [
+                {
+                    "hora": "11:00",
+                    "titulo": "Ingreso del público",
+                    "descripcion": "Apertura del evento. Los asistentes pueden entrar y salir durante la jornada.",
+                    "tipo": "general"
+                },
+                {
+                    "hora": "12:00",
+                    "titulo": "Premios a los primeros en llegar",
+                    "descripcion": "Regalos y sorteos para quienes llegaron primero.",
+                    "tipo": "general"
+                },
+                {
+                    "hora": "13:00",
+                    "titulo": "Concursos y subastas",
+                    "descripcion": "Adivina el opening, trivias y subasta de productos anime desde Bs 1.",
+                    "tipo": "general"
+                },
+                {
+                    "hora": "14:00",
+                    "titulo": "Karaoke Anime Music",
+                    "descripcion": "Participación musical con oportunidad de ganar un cupo directo a la gran final.",
+                    "tipo": "general"
+                },
+                {
+                    "hora": "15:00",
+                    "titulo": "Pasarela cosplay libre",
+                    "descripcion": "Espacio para que los cosplayers presenten sus trajes.",
+                    "tipo": "cosplay"
+                },
+                {
+                    "hora": "16:00",
+                    "titulo": "Descanso del escenario",
+                    "descripcion": "Pausa de las actividades escénicas para visitar los stands.",
+                    "tipo": "general"
+                },
+                {
+                    "hora": "17:00",
+                    "titulo": "Waifus navideñas",
+                    "descripcion": "Pasarela para cosplayers invitadas con personajes en versión navideña.",
+                    "tipo": "cosplay"
+                },
+                {
+                    "hora": "18:00",
+                    "titulo": "Subastas y sorteos",
+                    "descripcion": "Productos anime desde Bs 1 y sorteos de canastones.",
+                    "tipo": "general"
+                },
+                {
+                    "hora": "18:15",
+                    "titulo": "La Vizcacha y lluvia de premios",
+                    "descripcion": "Concierto anime para cantar junto al público.",
+                    "tipo": "general"
+                },
+                {
+                    "hora": "19:00",
+                    "titulo": "Cosplay individual rumbo a Otaku Palooza",
+                    "descripcion": "Concurso individual de cosplay rumbo a la final nacional de 2027.",
+                    "tipo": "cosplay"
+                },
+                {
+                    "hora": "20:00",
+                    "titulo": "Fin del evento",
+                    "descripcion": "Cierre de la Feria Anime Navideña.",
+                    "tipo": "general"
+                }
+            ],
+
+            "participacion": {
+                "asistir": {
+                    "entradaGratuita": true,
+                    "puntosVenta": []
+                },
+
+                "concursos": [
+                    {
+                        "id": "cosplay-individual-otaku-palooza",
+                        "nombre": "Cosplay individual",
+                        "subtitulo": "Rumbo a Otaku Palooza 2027",
+                        "tipo": "cosplay",
+                        "modalidad": "Individual",
+                        "costoInscripcion": 0,
+                        "edadMinima": 18,
+
+                        "inscripcion": {
+                            "fecha": "2026-12-20",
+                            "horaLimite": "16:45",
+                            "horaConcurso": "19:00",
+                            "lugar": "Durante el evento"
+                        },
+
+                        "requisitos": [
+                            "Presentar una imagen impresa a color del personaje.",
+                            "Preparar un video en formato MP4 o AVI, o audio en MP3.",
+                            "Llevar la presentación en USB.",
+                            "Presentar un número telefónico de referencia."
+                        ],
+
+                        "condiciones": [
+                            "La presentación debe durar máximo 3 minutos y 30 segundos.",
+                            "El armado puede durar hasta 60 segundos.",
+                            "El desarmado puede durar hasta 30 segundos.",
+                            "Se permiten hasta dos personas de apoyo vestidas completamente de negro.",
+                            "No se permiten personajes originales, fanart, genderbend ni crossover.",
+                            "No se permiten materiales peligrosos ni elementos que ensucien el escenario."
+                        ],
+
+                        "evaluacion": [
+                            {
+                                "criterio": "Traje cosplay",
+                                "porcentaje": 50
+                            },
+                            {
+                                "criterio": "Presentación",
+                                "porcentaje": 50
+                            }
+                        ],
+
+                        "premios": [
+                            {
+                                "puesto": 1,
+                                "descripcion": "Bs 1000, cupo directo a la final de Otaku Palooza 2027, cena y souvenir."
+                            },
+                            {
+                                "puesto": 2,
+                                "descripcion": "Bs 200 en efectivo."
+                            },
+                            {
+                                "puesto": 3,
+                                "descripcion": "Canastón anime."
+                            }
+                        ],
+
+                        "fechaFinal": "2027-11-14",
+
+                        "reglamento": {
+                            "url": "https://docs.google.com/document/d/1jLxjUbI8UNoQOwBcOlLLj92d3sP_p2gk63dnwQMkWPE/mobilebasic?sfnsn=wa"
+                        },
+
+                        "contacto": null
+                    },
+
+                    {
+                        "id": "pasarela-cosplay-libre",
+                        "nombre": "Pasarela cosplay libre",
+                        "tipo": "cosplay",
+                        "modalidad": "Pasarela",
+                        "costoInscripcion": null,
+                        "hora": "15:00",
+
+                        "descripcion": "Pasarela abierta para cosplayers que quieran presentar sus trajes.",
+
+                        "requisitos": [],
+                        "premios": [],
+                        "reglamento": {
+                            "url": "null"
+                        },
+                        "contacto": null
+                    },
+
+                    {
+                        "id": "waifus-navidenas",
+                        "nombre": "Waifus navideñas",
+                        "tipo": "cosplay",
+                        "modalidad": "Pasarela",
+                        "costoInscripcion": 0,
+                        "hora": "17:00",
+
+                        "descripcion": "Pasarela de personajes geek y otaku en sus respectivas versiones navideñas.",
+
+                        "premios": [
+                            {
+                                "puesto": null,
+                                "descripcion": "Bs 150 en efectivo y canastón para las ganadoras."
+                            }
+                        ],
+
+                        "requisitos": [
+                            "Representar un personaje geek u otaku en versión navideña."
+                        ],
+
+                        "reglamento": {
+                            "url": null
+                        },
+                        "contacto": null
+                    },
+
+                    {
+                        "id": "pasarela-cosplay-canastones",
+                        "nombre": "Gran pasarela cosplay canastones",
+                        "tipo": "cosplay",
+                        "modalidad": "Pasarela",
+                        "costoInscripcion": 0,
+                        "hora": null,
+
+                        "descripcion": "Pasarela con premiación por diferentes categorías de cosplay.",
+
+                        "categorias": [
+                            "Mejor cosplay femenino",
+                            "Mejor cosplay masculino",
+                            "Mejor cosplay niño",
+                            "Mejor cosplay niña",
+                            "Mejor botarga",
+                            "Mejor armadura",
+                            "Mejor cosplay pobre"
+                        ],
+
+                        "premios": [
+                            {
+                                "puesto": null,
+                                "descripcion": "Canastones para las categorías premiadas."
+                            }
+                        ],
+
+                        "requisitos": [
+                            "Se permiten personajes de anime, manga, videojuegos, cómics, series o creación propia.",
+                            "La modalidad es una presentación visual rápida.",
+                            "Se dará prioridad a trajes nuevos y a la variedad de participantes."
+                        ],
+
+                        "reglamento": {
+                            "url": "https://docs.google.com/document/d/1jLxjUbI8UNoQOwBcOlLLj92d3sP_p2gk63dnwQMkWPE/mobilebasic?sfnsn=wa"
+                        },
+                        "contacto": null
+                    }
+                ],
+
+                "expositores": null
+            },
+
+            "organizador": {
+                "nombre": "Anime Kai",
+                "redes": [
+                    {
+                    "nombre": "Facebook",
+                    "url": "https://www.facebook.com/share/19uehDtPeQ/",
+                    "icono": "facebook-fill.svg"
+                    },
+                    {
+                    "nombre": "TikTok",
+                    "url": "https://www.tiktok.com/@animekai.bo?_r=1&_t=ZS-9BuKJiAvnk8",
+                    "icono": "tiktok-fill.svg"
+                    }
+                ],
+                "paginaOficial": null
+                }
+        }
+    ]
+}

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Detalle del evento | COSPACE</title>
+
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/evento.css">
+</head>
+
+<body class="event-page">
+
+    <header class="site-header">
+
+        <a class="site-header__brand" href="inicio.html">
+            COSPACE
+        </a>
+
+        <div class="home-header__profile">
+
+            <a class="icon-button" href="perfil.html" aria-label="Mi perfil">
+                <img src="../assets/icons/circle-user-round.svg" alt="">
+            </a>
+
+            <button class="icon-button" type="button"
+                    aria-label="Abrir menú de perfil">
+                <img src="../assets/icons/chevron-down.svg" alt="">
+            </button>
+
+        </div>
+
+    </header>
+
+    <main class="event-main">
+
+        <a class="event-back btn btn--purple" href="inicio.html">
+            <img src="../assets/icons/circle-arrow-right.svg" alt="">
+            Volver a inicio
+        </a>
+
+        <p class="event-message" id="evento-mensaje" hidden>
+            No se encontró la información de este evento.
+        </p>
+
+        <article class="event-detail" id="evento-detalle" hidden>
+
+            <!-- IMAGEN Y NOMBRE DEL EVENTO -->
+
+            <section class="event-hero">
+
+                <div class="event-hero__image-container">
+                    <img
+                        class="event-hero__image"
+                        id="evento-imagen"
+                        src=""
+                        alt=""
+                    >
+                </div>
+
+                <h1 class="event-hero__title" id="evento-nombre"></h1>
+
+            </section>
+
+
+            <!-- DESCRIPCIÓN, FECHA, HORARIO Y ORGANIZADOR -->
+
+            <section class="event-overview">
+
+                <div class="event-overview__description">
+
+                    <h2>Sobre el evento</h2>
+
+                    <p id="evento-descripcion"></p>
+
+                </div>
+
+                <div class="event-overview__facts">
+
+                    <div class="event-fact">
+                        <span class="event-fact__label">Fecha</span>
+                        <p id="evento-fecha"></p>
+                    </div>
+
+                    <div class="event-fact">
+                        <span class="event-fact__label">Horario</span>
+                        <p id="evento-horario"></p>
+                    </div>
+
+                    <div class="event-fact event-fact--organizer">
+
+                        <span class="event-fact__label">Organiza</span>
+
+                        <p id="evento-organizador"></p>
+
+                        <div class="event-socials" id="evento-redes" hidden></div>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- UBICACIÓN -->
+
+            <section class="event-section event-location">
+
+                <h2>¿Dónde se realiza?</h2>
+
+                <div class="event-location__content">
+
+                    <div class="event-location__information">
+
+                        <h3 id="evento-lugar-nombre"></h3>
+
+                        <p id="evento-direccion"></p>
+
+                        <p class="event-location__city" id="evento-ciudad"></p>
+
+                        <a
+                            class="btn btn--yellow"
+                            id="evento-mapa"
+                            href="#"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            hidden
+                        >
+                            Ver ubicación en Google Maps
+                        </a>
+
+                    </div>
+
+                    <figure class="event-location__map"
+                            id="evento-croquis-contenedor" hidden>
+
+                        <img
+                            id="evento-croquis"
+                            src=""
+                            alt="Croquis para llegar al evento"
+                        >
+
+                    </figure>
+
+                </div>
+
+            </section>
+
+
+            <!-- ACTIVIDADES Y CRONOGRAMA -->
+
+            <div class="event-program-grid">
+
+                <section class="event-section event-panel"
+                         id="seccion-actividades">
+
+                    <h2>Actividades del evento</h2>
+
+                    <div class="event-list" id="evento-actividades"></div>
+
+                </section>
+
+
+                <section class="event-section event-panel"
+                         id="seccion-programa">
+
+                    <h2>Cronograma</h2>
+
+                    <div class="event-schedule" id="evento-programa"></div>
+
+                </section>
+
+            </div>
+
+
+            <!-- PARTICIPACIÓN Y CONCURSOS -->
+
+            <section class="event-section event-participation"
+                     id="seccion-participacion" hidden>
+
+                <h2>Participación</h2>
+
+                <span class="event-participation__label">
+                    Concursos
+                </span>
+
+                <div class="event-contests" id="evento-concursos"></div>
+
+            </section>
+
+        </article>
+
+    </main>
+
+    <script src="../js/menu.js"></script>
+    <script src="../js/evento.js" defer></script>
+
+</body>
+</html>

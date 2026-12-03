@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Personajes | COSPACE</title>
+
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+
+<body class="home-page personajes-page">
+
+    <!-- ENCABEZADO -->
+    <header class="site-header">
+
+        <div class="home-header__left">
+
+            <button
+                class="menu-toggle"
+                type="button"
+                aria-label="Abrir menú de navegación"
+                aria-expanded="false"
+                aria-controls="menu-principal">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+            <a class="site-header__brand" href="inicio.html">
+                COSPACE
+            </a>
+
+        </div>
+
+        <!-- MENÚ DE NAVEGACIÓN -->
+        <nav class="menu-panel"
+            id="menu-principal"
+            aria-label="Menú principal"
+            hidden>
+
+            <a class="menu-panel__home" href="inicio.html">
+                Inicio
+            </a>
+
+            <div class="menu-panel__categories">
+
+                <p class="menu-panel__heading">Categorías</p>
+
+                <a class="menu-link menu-link--tutoriales"
+                    href="tutoriales.html">
+                    Tutoriales
+                </a>
+
+                <a class="menu-link menu-link--personajes"
+                    href="personajes.html">
+                    Personajes
+                </a>
+
+                <a class="menu-link menu-link--tiendas"
+                    href="tiendas.html">
+                    Tiendas y Cosmakers
+                </a>
+
+            </div>
+
+        </nav>
+
+        <!-- PERFIL -->
+        <div class="home-header__profile">
+
+            <a class="icon-button"
+                href="perfil.html"
+                aria-label="Mi perfil">
+
+                <img src="../assets/icons/circle-user-round.svg" alt="">
+
+            </a>
+
+            <button class="icon-button"
+                type="button"
+                aria-label="Abrir menú de perfil">
+
+                <img src="../assets/icons/chevron-down.svg" alt="">
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="personajes-main">
+
+        <!-- PRESENTACIÓN -->
+        <section class="personajes-intro">
+
+            <h3>Personajes</h3>
+
+            <p>
+                Explora tus personajes favoritos y descubre sus historias,
+                apariencias y características para dar vida a tu cosplay.
+            </p>
+
+        </section>
+
+
+        <!-- BUSCADOR -->
+        <section class="personajes-tools">
+
+            <div class="personajes-search">
+
+                <h4>Buscar personajes</h4>
+
+                <div class="personajes-search__field">
+
+                    <img
+                        src="../assets/icons/search.svg"
+                        alt="">
+
+                    <input
+                        type="search"
+                        id="buscar-personaje"
+                        placeholder="Buscar personajes o series..."
+                        aria-label="Buscar personajes o series">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- LISTADO -->
+        <section class="personajes-section">
+
+            <div class="personajes-section__header">
+
+                <h4>Todos los personajes</h4>
+
+                <span>A–Z</span>
+
+            </div>
+
+            <!-- Aquí JavaScript insertará las tarjetas -->
+            <div
+                class="personajes-grid"
+                id="personajes-lista">
+            </div>
+
+            <!-- Mensaje sin resultados -->
+            <p
+                class="personajes-empty"
+                id="personajes-vacios"
+                hidden>
+
+                No se encontraron personajes.
+
+            </p>
+
+            <!-- Mensaje de error -->
+            <p
+                class="personajes-empty"
+                id="personajes-error"
+                hidden>
+
+                No se pudieron cargar los personajes.
+
+            </p>
+
+            <!-- PAGINACIÓN -->
+            <nav
+                class="personajes-pagination"
+                id="personajes-paginacion"
+                aria-label="Paginación de personajes">
+            </nav>
+
+        </section>
+
+    </main>
+
+
+    <!-- PLANTILLA DE TARJETAS -->
+    <template id="personaje-template">
+
+        <article class="personaje-card">
+
+            <a class="personaje-card__link" href="#">
+
+                <div class="personaje-card__image-container">
+
+                    <img
+                        class="personaje-card__image"
+                        src=""
+                        alt="">
+
+                </div>
+
+                <div class="personaje-card__content">
+
+                    <h2 class="personaje-card__name"></h2>
+
+                    <p class="personaje-card__works"></p>
+
+                </div>
+
+            </a>
+
+        </article>
+
+    </template>
+
+
+    <!-- SCRIPTS -->
+    <script src="../js/menu.js"></script>
+    <script src="../js/personajes.js"></script>
+
+</body>
+</html>

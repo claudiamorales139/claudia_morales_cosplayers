@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Adaptación a celulares y computadoras -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Nombre de la página -->
+    <title>COSPACE - perfil</title>
+
+    <!-- CSS principal -->
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+
+<body class="login-page">
+
+    <!-- ENCABEZADO -->
+    <header class="register-header">
+
+        <!-- Nombre del sitio; permite volver a la bienvenida -->
+        <a class="site-header__brand" href="../index.html">
+            COSPACE
+        </a>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="register-main">
+
+        <!-- FORMULARIO DE INICIO DE SESIÓN -->
+        <form class="form-card form" id="login-form" method="post">
+
+            <!-- Título del formulario -->
+            <h2 class="form__title">
+                Iniciar sesión
+            </h2>
+
+
+            <!-- CAMPO DE EMAIL -->
+            <div class="form-field">
+
+                <h3 class="form-label">
+                    <label for="email">Email</label>
+                </h3>
+
+                <input
+                    class="form-input"
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Ingresa tu email"
+                    autocomplete="email"
+                    required
+                >
+
+            </div>
+
+
+            <!-- CAMPO DE CONTRASEÑA -->
+            <div class="form-field">
+
+                <h3 class="form-label">
+                    <label for="contrasena">Contraseña</label>
+                </h3>
+
+                <input
+                    class="form-input"
+                    type="password"
+                    id="contrasena"
+                    name="contrasena"
+                    placeholder="Ingresa tu contraseña"
+                    autocomplete="current-password"
+                    required
+                >
+
+            </div>
+
+
+            <!-- BOTÓN DE INICIO DE SESIÓN -->
+            <div class="form__actions">
+
+                <button class="btn btn--purple" type="submit">
+                    Iniciar sesión
+                </button>
+
+            </div>
+
+
+            <!-- ENLACE A REGISTRO -->
+            <p class="form-message">
+                ¿No tienes una cuenta?
+                <a href="registro.html">Regístrate</a>
+            </p>
+
+        </form>
+
+    </main>
+
+</body>
+
+</html>

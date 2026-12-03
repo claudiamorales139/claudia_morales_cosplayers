@@ -1,0 +1,235 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutorial | COSPACE</title>
+
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+
+<body class="home-page tutorial-detail-page">
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <div class="home-header__left">
+
+            <button
+                class="menu-toggle"
+                type="button"
+                aria-label="Abrir menú de navegación"
+                aria-expanded="false"
+                aria-controls="menu-principal"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <a class="site-header__brand" href="inicio.html">
+                COSPACE
+            </a>
+
+        </div>
+
+        <nav class="menu-panel" id="menu-principal"
+            aria-label="Menú principal" hidden>
+
+            <a class="menu-panel__home" href="inicio.html">
+                Inicio
+            </a>
+
+            <div class="menu-panel__categories">
+
+                <p class="menu-panel__heading">Categorías</p>
+
+                <a class="menu-link menu-link--tutoriales" href="tutoriales.html">
+                    Tutoriales
+                </a>
+
+                <a class="menu-link menu-link--personajes" href="personajes.html">
+                    Personajes
+                </a>
+
+                <a class="menu-link menu-link--tiendas" href="tiendas.html">
+                    Tiendas y Cosmakers
+                </a>
+
+            </div>
+
+        </nav>
+
+        <div class="home-header__profile">
+
+            <a class="icon-button" href="perfil.html" aria-label="Mi perfil">
+                <img src="../assets/icons/circle-user-round.svg" alt="">
+            </a>
+
+            <button class="icon-button" type="button" aria-label="Abrir menú de perfil">
+                <img src="../assets/icons/chevron-down.svg" alt="">
+            </button>
+
+        </div>
+
+    </header>
+
+
+    
+<!-- Contenido principal -->
+<main class="tutorial-detail-main">
+
+    <!-- Migas de pan -->
+    <nav class="tutorial-breadcrumb" aria-label="Ruta de navegación">
+
+        <a href="tutoriales.html">Tutoriales</a>
+
+        <span>/</span>
+
+        <a class="tutorial-breadcrumb__category" href="tutoriales.html">
+            Pelucas
+        </a>
+
+        <span>/</span>
+
+        <span aria-current="page">Tutorial 1</span>
+
+    </nav>
+
+    <!-- Encabezado del tutorial -->
+    <section class="tutorial-detail-header">
+
+        <div class="tutorial-detail-header__info">
+
+            <h1 class="tutorial-detail-title"></h1>
+
+            <div class="tutorial-detail-labels">
+
+                <span class="tutorial-label tutorial-label--difficulty"></span>
+
+                <span class="tutorial-label tutorial-label--category"></span>
+
+            </div>
+
+        </div>
+
+        <button class="tutorial-save-button" type="button">
+            Guardar
+        </button>
+
+    </section>
+
+
+    <!-- Presentación del tutorial -->
+    <section class="tutorial-overview">
+
+        <!-- Imagen principal -->
+        <div class="tutorial-overview__image-container">
+
+            <img class="tutorial-overview__image" src="" alt="">
+
+        </div>
+
+
+        <!-- Información del tutorial -->
+        <div class="tutorial-overview__content">
+
+            <!-- Descripción -->
+            <div class="tutorial-overview__description">
+
+                <h2>Descripción</h2>
+
+                <p></p>
+
+            </div>
+
+
+            <!-- Materiales -->
+            <div class="tutorial-overview__materials">
+
+                <h2>Materiales necesarios</h2>
+
+                <ul></ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Procedimiento -->
+    <section class="tutorial-procedure">
+
+        <h2>Procedimiento</h2>
+
+        <div class="tutorial-procedure__grid" id="procedimiento-lista">
+
+            <!-- Los pasos se cargarán desde tutoriales.json -->
+
+        </div>
+
+    </section>
+
+
+    <!-- Plantilla de los pasos -->
+    <template id="procedimiento-template">
+
+        <article class="procedure-card">
+
+            <div class="procedure-card__image-container">
+
+                <img class="procedure-card__image" src="" alt="">
+
+            </div>
+
+            <div class="procedure-card__content">
+
+                <span class="procedure-card__number"></span>
+
+                <h3 class="procedure-card__title"></h3>
+
+                <p class="procedure-card__description"></p>
+
+            </div>
+
+        </article>
+
+    </template>
+
+
+    <!-- Información adicional -->
+    <section class="tutorial-additional">
+
+        <!-- Recomendaciones -->
+        <div class="tutorial-recommendations">
+
+            <h2>Recomendaciones</h2>
+
+            <ul></ul>
+
+        </div>
+
+
+        <!-- Fuente original -->
+        <div class="tutorial-source">
+            <h2>Tutorial original</h2>
+
+            <p class="tutorial-source__platform"></p>
+
+            <a class="tutorial-source__link" href="#" target="_blank" rel="noopener noreferrer">
+                Ver original
+                <img src="../assets/icons/circle-arrow-right.svg" alt="">
+            </a>
+        </div>
+
+    </section>
+
+</main>
+
+<script src="../js/menu.js"></script>
+<script src="../js/tutorial-detalle.js"></script>
+
+</body>
+</html>

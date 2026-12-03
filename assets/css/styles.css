@@ -1,0 +1,3844 @@
+
+/* =====================================================
+   1. TIPOGRAFÍAS LOCALES
+===================================================== */
+
+@font-face {
+    font-family: "Poppins";
+    src: url("../fonts/Poppins-Medium.ttf") format("truetype");
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Poppins";
+    src: url("../fonts/Poppins-SemiBold.ttf") format("truetype");
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "DM Sans";
+    src: url("../fonts/DMSans_18pt-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+/* =====================================================
+   2. VARIABLES GLOBALES
+===================================================== */
+
+:root {
+    /* Colores de identidad visual */
+    --color-fucsia: #F2059F;
+    --color-morado: #772A8C;
+    --color-turquesa: #1BD2E3;
+    --color-naranja: #F89323;
+    --color-amarillo: #FFE347;
+    --color-morado-oscuro: #230030;
+    --color-claro: #FBF5FC;
+
+    /* Colores de texto */
+    --color-texto-boton: var(--color-morado-oscuro);
+    --color-texto-claro: var(--color-claro);
+
+    /* Tipografías */
+    --font-heading: "Poppins", sans-serif;
+    --font-body: "DM Sans", sans-serif;
+
+    /* Tamaños tipográficos */
+    --size-h1: 40px;
+    --size-h2: 32px;
+    --size-h3: 24px;
+    --size-h4: 20px;
+    --size-body: 16px;
+    --size-small: 14px;
+    --size-label: 12px;
+
+    /* Espaciados */
+    --space-xs: 4px;
+    --space-sm: 8px;
+    --space-md: 16px;
+    --space-lg: 24px;
+    --space-xl: 32px;
+    --space-2xl: 48px;
+
+    /* Espaciado lateral de página */
+    --page-padding: 24px;
+}
+
+
+/* =====================================================
+   3. RESET Y CONFIGURACIÓN GENERAL
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--color-morado-oscuro);
+    color: var(--color-claro);
+    font-family: var(--font-body);
+    font-size: var(--size-body);
+    font-weight: 400;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--font-heading);
+}
+
+h1 {
+    font-size: var(--size-h1);
+    font-weight: 600;
+}
+
+h2 {
+    font-size: var(--size-h2);
+    font-weight: 600;
+}
+
+h3 {
+    font-size: var(--size-h3);
+    font-weight: 500;
+}
+
+h4 {
+    font-size: var(--size-h4);
+    font-weight: 500;
+}
+
+p {
+    font-size: var(--size-body);
+}
+
+small {
+    font-size: var(--size-small);
+}
+
+main {
+    padding: var(--page-padding);
+}
+
+
+/* =====================================================
+   4. COMPONENTES GENERALES
+===================================================== */
+
+/* ---------- Botones ---------- */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-sm);
+
+    min-height: 44px;
+    padding: 12px 24px;
+
+    border: none;
+    border-radius: 999px;
+
+    background-color: var(--color-morado);
+    color: var(--color-claro);
+
+    font-family: var(--font-heading);
+    font-size: 16px;
+    font-weight: 500;
+    text-align: center;
+    text-decoration: none;
+
+    cursor: pointer;
+}
+
+.btn img,
+.btn svg {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+}
+
+/* Variantes de color */
+
+.btn--fuchsia {
+    background-color: var(--color-fucsia);
+    color: var(--color-texto-boton);
+}
+
+.btn--purple {
+    background-color: var(--color-morado);
+    color: var(--color-texto-claro);
+}
+
+.btn--turquoise {
+    background-color: var(--color-turquesa);
+    color: var(--color-texto-boton);
+}
+
+.btn--orange {
+    background-color: var(--color-naranja);
+    color: var(--color-texto-boton);
+}
+
+.btn--yellow {
+    background-color: var(--color-amarillo);
+    color: var(--color-texto-boton);
+}
+
+.btn--dark {
+    background-color: var(--color-morado-oscuro);
+    color: var(--color-texto-claro);
+}
+
+/* Variantes de tamaño y distribución */
+
+.btn--with-icon {
+    gap: 10px;
+}
+
+.btn--small {
+    min-height: 36px;
+    padding: 8px 16px;
+    font-size: 14px;
+}
+
+.btn--full {
+    width: 100%;
+}
+
+
+/* ---------- Tarjetas que funcionan como botones ---------- */
+
+.card-button {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: var(--space-sm);
+
+    min-width: 0;
+    padding: var(--space-md);
+
+    border: none;
+    border-radius: 16px;
+
+    background-color: var(--color-morado);
+    color: var(--color-claro);
+
+    text-align: left;
+    text-decoration: none;
+
+    cursor: pointer;
+}
+
+.card-button__title {
+    font-family: var(--font-heading);
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.card-button__description {
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.card-button--with-arrow,
+.card-button--dropdown {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card-button img,
+.card-button svg {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+
+/* ---------- Tarjetas generales ---------- */
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+
+    padding: var(--space-lg);
+
+    border-radius: 16px;
+
+    background-color: var(--color-morado);
+    color: var(--color-claro);
+}
+
+.card__image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.card__content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.card__title {
+    font-family: var(--font-heading);
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.card__description {
+    font-family: var(--font-body);
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.card__meta {
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.card__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+    margin-top: auto;
+}
+
+
+/* ---------- Formularios ---------- */
+
+.form-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+
+    width: 100%;
+    max-width: 480px;
+
+    margin: 0 auto;
+    padding: var(--space-2xl);
+
+    border: 1px solid rgba(251, 245, 252, 0.2);
+    border-radius: 24px;
+
+    background-color: rgba(119, 42, 140, 0.2);
+    color: var(--color-claro);
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+}
+
+.form__title {
+    font-family: var(--font-heading);
+    font-size: var(--size-h2);
+    font-weight: 600;
+    color: var(--color-claro);
+    text-align: center;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.form-label {
+    font-family: var(--font-heading);
+    font-size: var(--size-h3);
+    font-weight: 500;
+    color: var(--color-claro);
+}
+
+.form-input {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 16px;
+
+    border: 1px solid rgba(251, 245, 252, 0.5);
+    border-radius: 12px;
+
+    background-color: rgba(119, 42, 140, 0.2);
+    color: var(--color-claro);
+
+    font-family: var(--font-body);
+    font-size: var(--size-body);
+    font-weight: 400;
+}
+
+.form-input::placeholder {
+    color: var(--color-claro);
+    opacity: 0.7;
+}
+
+.form-input:focus {
+    outline: 2px solid var(--color-turquesa);
+    outline-offset: 2px;
+}
+
+.form-input--error {
+    border-color: var(--color-fucsia);
+    background-color: #FCE3F4;
+}
+
+.form-message {
+    color: var(--color-claro);
+    font-family: var(--font-body);
+    font-size: var(--size-small);
+    text-align: center;
+    line-height: 1.6;
+}
+
+.form-message--error {
+    color: var(--color-fucsia);
+}
+
+.form-message a {
+    color: var(--color-claro);
+    font-weight: 600;
+}
+
+.form__actions {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: var(--space-sm);
+}
+
+.form__actions .btn {
+    display: inline-flex;
+    width: fit-content;
+}
+
+
+/* =====================================================
+   5. ENCABEZADO Y NAVEGACIÓN
+===================================================== */
+
+/* Encabezado general */
+
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-lg);
+
+    padding: var(--space-lg) var(--page-padding);
+
+    background-color: var(--color-morado-oscuro);
+    color: var(--color-claro);
+}
+
+.site-header__brand {
+    color: var(--color-claro);
+    font-family: var(--font-heading);
+    font-size: var(--size-h3);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.site-header__actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: var(--space-md);
+}
+
+/* Botones de íconos */
+
+.icon-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 44px;
+    height: 44px;
+
+    border: none;
+    border-radius: 12px;
+
+    background-color: transparent;
+    color: var(--color-claro);
+
+    cursor: pointer;
+}
+
+.icon-button img,
+.icon-button svg {
+    width: 24px;
+    height: 24px;
+}
+
+/* Menú de navegación */
+
+.menu-toggle {
+    display: none;
+}
+
+.menu-panel {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+
+    padding: var(--space-lg);
+
+    background-color: var(--color-morado);
+    color: var(--color-claro);
+}
+
+.menu-panel__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.menu-link {
+    display: flex;
+    align-items: center;
+
+    padding: 12px;
+    border-radius: 12px;
+
+    color: var(--color-claro);
+    font-family: var(--font-heading);
+    font-size: 24px;
+    font-weight: 500;
+
+    text-decoration: none;
+}
+
+.menu-link--personajes {
+    color: var(--color-fucsia);
+}
+
+.menu-link--tutoriales {
+    color: var(--color-turquesa);
+}
+
+.menu-link--tiendas {
+    color: var(--color-naranja);
+}
+
+.menu-panel.is-hidden {
+    display: none;
+}
+
+
+/* =====================================================
+   6. PÁGINA DE BIENVENIDA
+===================================================== */
+
+.welcome-main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: calc(100vh - 100px);
+    padding: var(--space-2xl) var(--page-padding);
+}
+
+.welcome {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 100%;
+    max-width: 760px;
+
+    gap: var(--space-lg);
+    text-align: center;
+}
+
+.welcome__title {
+    font-size: clamp(48px, 8vw, 80px);
+    line-height: 1.1;
+}
+
+.welcome__subtitle {
+    font-size: var(--size-h2);
+    line-height: 1.3;
+}
+
+.welcome__description {
+    max-width: 600px;
+    line-height: 1.7;
+}
+
+
+/* =====================================================
+   7. PÁGINA DE REGISTRO
+===================================================== */
+
+.register-page {
+    min-height: 100vh;
+    color: var(--color-claro);
+}
+
+.register-header {
+    display: flex;
+    justify-content: center;
+    padding: var(--space-xl) var(--page-padding);
+}
+
+.register-main {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    padding: var(--space-lg) var(--page-padding) var(--space-2xl);
+}
+
+
+/* =====================================================
+   8. PÁGINA DE INICIO
+===================================================== */
+
+/* Encabezado */
+
+.home-header__left {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+}
+
+.home-header__profile {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+}
+
+/* Avatar */
+
+.home-header__profile .icon-button:first-child {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 48px;
+    padding: 0;
+
+    border: 1px solid rgba(251, 245, 252, 0.4);
+    border-radius: 50%;
+
+    background-color: rgba(119, 42, 140, 0.2);
+
+    overflow: hidden;
+}
+
+.home-header__profile .icon-button:first-child img {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    filter: brightness(0) invert(1);
+}
+
+/* Flecha del perfil */
+
+.home-header__profile .icon-button:last-child {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 24px;
+    height: 24px;
+    padding: 0;
+
+    border: none;
+    background: transparent;
+}
+
+.home-header__profile .icon-button:last-child img {
+    width: 24px;
+    height: 24px;
+    filter: brightness(0) invert(1);
+}
+
+/* Página */
+
+.home-page {
+    min-height: 100vh;
+}
+
+.home-main {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xl);
+
+    width: 100%;
+    padding: var(--space-md) var(--page-padding) var(--space-2xl);
+}
+
+/* Presentación */
+
+.home-intro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: var(--space-lg);
+
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+
+    text-align: center;
+}
+
+.home-intro h1 {
+    font-family: var(--font-heading);
+    font-size: var(--size-h1);
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--color-claro);
+}
+
+.home-intro p {
+    max-width: 700px;
+
+    font-family: var(--font-body);
+    font-size: var(--size-body);
+    line-height: 1.6;
+    color: var(--color-claro);
+}
+
+/* Botones de categorías */
+
+.home-categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: var(--space-md);
+    width: 100%;
+    margin-top: var(--space-sm);
+}
+
+.home-categories .btn {
+    width: fit-content;
+}
+
+
+/* =====================================================
+   9. EVENTOS EN LA PÁGINA DE INICIO
+===================================================== */
+
+.home-events {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+    width: 100%;
+}
+
+.home-events__header {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.home-events__header h2 {
+    font-family: var(--font-heading);
+    font-size: var(--size-h2);
+    color: var(--color-claro);
+}
+
+.home-events__header p {
+    font-family: var(--font-body);
+    font-size: var(--size-body);
+    color: var(--color-claro);
+}
+
+/* Cuadrícula de eventos */
+
+.home-events__list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-xl);
+    width: 100%;
+}
+
+/* Tarjeta */
+
+.event-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+
+    border-radius: 20px;
+
+    background-color: var(--color-amarillo);
+    color: var(--color-morado-oscuro);
+}
+
+/* Imagen */
+
+.event-card__image-container {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+}
+
+.event-card__image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Contenido */
+
+.event-card__content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex: 1;
+
+    gap: var(--space-sm);
+    padding: var(--space-lg);
+}
+
+.event-card__title {
+    font-family: var(--font-heading);
+    font-size: var(--size-h3);
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: normal;
+    color: var(--color-morado-oscuro);
+}
+
+/* Información del evento */
+
+.event-card__details {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    letter-spacing: normal;
+}
+
+.event-card__date,
+.event-card__place {
+    font-family: var(--font-body);
+    font-size: var(--size-body);
+    line-height: 1.5;
+    color: var(--color-morado-oscuro);
+}
+
+.event-card__description {
+    letter-spacing: normal;
+}
+
+/* Botón */
+
+.event-card__more {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-sm);
+
+    width: fit-content;
+    align-self: flex-end;
+
+    margin-top: auto;
+}
+
+.event-card__more img {
+    width: 18px;
+    height: 18px;
+    filter: brightness(0) invert(1);
+}
+
+
+/* =====================================================
+   10. PÁGINA DE DETALLE DE EVENTO
+===================================================== */
+
+.event-page {
+    min-height: 100vh;
+    background-color: var(--color-morado-oscuro);
+    color: var(--color-claro);
+}
+
+.event-main {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto;
+    padding: var(--space-xl) var(--page-padding);
+}
+
+/* Enlace para volver */
+
+.event-back {
+    display: inline-flex;
+    align-self: flex-start;
+
+    color: var(--color-claro);
+    font-family: var(--font-body);
+    font-size: var(--size-body);
+
+    text-decoration: none;
+}
+
+/* Contenedor del evento */
+
+.event-detail {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xl);
+    width: 100%;
+}
+
+/* Imagen principal */
+
+.event-detail__image-container {
+    width: 100%;
+    aspect-ratio: 16 / 7;
+
+    overflow: hidden;
+    border-radius: 20px;
+
+    background-color: var(--color-morado);
+}
+
+.event-detail__image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Contenido */
+
+.event-detail__content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xl);
+    width: 100%;
+}
+
+.event-detail__title {
+    font-family: var(--font-heading);
+    font-size: var(--size-h1);
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--color-claro);
+}
+
+/* Información principal */
+
+.event-detail__information {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-xl);
+
+    padding: var(--space-lg) 0;
+
+    border-top: 1px solid rgba(251, 245, 252, 0.3);
+    border-bottom: 1px solid rgba(251, 245, 252, 0.3);
+}
+
+.event-detail__info-item {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+}
+
+.event-detail__label {
+    font-family: var(--font-heading);
+    font-size: var(--size-small);
+    font-weight: 600;
+    color: var(--color-turquesa);
+}
+
+.event-detail__info-item p {
+    font-family: var(--font-body);
+    font-size: var(--size-body);
+    line-height: 1.5;
+    color: var(--color-claro);
+}
+
+/* Secciones */
+
+.event-detail__section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.event-detail__section h2 {
+    font-family: var(--font-heading);
+    font-size: var(--size-h2);
+    font-weight: 600;
+    color: var(--color-claro);
+}
+
+.event-detail__section p {
+    font-family: var(--font-body);
+    font-size: var(--size-body);
+    line-height: 1.7;
+    color: var(--color-claro);
+}
+
+/* Ubicación */
+
+.event-location__content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: var(--space-xl);
+}
+
+.event-location__information {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-md);
+}
+
+.event-location__information h3 {
+    font-family: var(--font-heading);
+    font-size: var(--size-h3);
+    font-weight: 600;
+    color: var(--color-turquesa);
+}
+
+.event-location__information .btn {
+    margin-top: var(--space-sm);
+}
+
+.event-location__map {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 16px;
+}
+
+.event-location__map img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Mensaje de error o ausencia */
+
+.event-message {
+    padding: var(--space-xl);
+    text-align: center;
+    color: var(--color-claro);
+}
+
+
+/* =====================================================
+   11. MENÚ HAMBURGUESA DE LA PÁGINA DE INICIO
+===================================================== */
+
+/* En escritorio no se muestra */
+
+.home-page .menu-toggle {
+    display: none;
+}
+
+.home-page .menu-panel[hidden] {
+    display: none !important;
+}
+
+
+/* =====================================================
+   12. PÁGINA DE TUTORIALES
+===================================================== */
+
+.tutoriales-main {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2xl);
+
+    width: 100%;
+    max-width: 1400px;
+
+    margin: 0 auto;
+    padding: var(--space-md) var(--page-padding) var(--space-2xl);
+}
+
+/* ---------- Presentación ---------- */
+
+.tutoriales-intro {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+    width: 100%;
+}
+
+.tutoriales-intro h3 {
+    font-family: var(--font-heading);
+    font-size: var(--size-h3);
+    font-weight: 600;
+    color: var(--color-claro);
+}
+
+.tutoriales-intro p {
+    max-width: 850px;
+
+    font-family: var(--font-body);
+    font-size: var(--size-body);
+    line-height: 1.6;
+    color: var(--color-claro);
+}
+
+
+/* ---------- Búsqueda y filtros ---------- */
+
+.tutoriales-tools {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xl);
+    width: 100%;
+}
+
+.tutoriales-search {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+    width: 100%;
+}
+
+.tutoriales-search h4,
+.tutoriales-filters h4,
+.tutoriales-categories > h4,
+.tutoriales-featured > h4 {
+    font-family: var(--font-heading);
+    font-size: var(--size-h4);
+    font-weight: 500;
+    color: var(--color-claro);
+}
+
+/* Campo de búsqueda */
+
+.tutoriales-search__field {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+
+    width: 100%;
+    max-width: 600px;
+    min-height: 48px;
+
+    padding: 0 var(--space-md);
+
+    border: 1px solid var(--color-claro);
+    border-radius: 12px;
+
+    background-color: transparent;
+}
+
+/* Ícono */
+
+.tutoriales-search__field img {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    filter: brightness(0) invert(1);
+}
+
+/* Campo de texto */
+
+.tutoriales-search__field input[type="search"] {
+    flex: 1;
+
+    width: 100%;
+    min-width: 0;
+    height: 46px;
+
+    padding: 0;
+
+    border: none;
+    outline: none;
+
+    appearance: none;
+    -webkit-appearance: none;
+
+    background-color: transparent;
+    color: var(--color-claro);
+
+    font-family: var(--font-body);
+    font-size: var(--size-body);
+}
+
+.tutoriales-search__field input[type="search"]::placeholder {
+    color: var(--color-claro);
+    opacity: 0.7;
+}
+
+/* Ocultar controles internos de Safari */
+
+.tutoriales-search__field input[type="search"]::-webkit-search-decoration,
+.tutoriales-search__field input[type="search"]::-webkit-search-cancel-button,
+.tutoriales-search__field input[type="search"]::-webkit-search-results-button,
+.tutoriales-search__field input[type="search"]::-webkit-search-results-decoration {
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+
+/* ---------- Filtros por dificultad ---------- */
+
+.tutoriales-filters {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+        "heading heading"
+        "options clear";
+
+    align-items: center;
+    row-gap: var(--space-md);
+    width: 100%;
+}
+
+.tutoriales-filters__header {
+    display: contents;
+}
+
+.tutoriales-filters__header h4 {
+    grid-area: heading;
+}
+
+.tutoriales-filters__header .btn {
+    grid-area: clear;
+    justify-self: end;
+    align-self: center;
+}
+
+.tutoriales-filters__options {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    grid-area: options;
+}
+
+.filter-button {
+    min-height: 44px;
+    padding: 10px 24px;
+
+    border: none;
+    border-radius: 10px;
+
+    background-color: var(--color-morado);
+    color: var(--color-claro);
+
+    font-family: var(--font-heading);
+    font-size: var(--size-small);
+    font-weight: 500;
+
+    cursor: pointer;
+}
+
+.filter-button.active {
+    background-color: var(--color-turquesa);
+    color: var(--color-morado-oscuro);
+}
+
+
+/* ---------- Explorar categorías ---------- */
+
+.tutoriales-categories {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+    width: 100%;
+}
+
+.tutoriales-categories__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-lg);
+    width: 100%;
+}
+
+.category-card {
+    display: flex;
+    align-items: center;
+    gap: var(--space-lg);
+
+    min-width: 0;
+    min-height: 130px;
+    padding: var(--space-lg);
+
+    border-radius: 16px;
+
+    background-color: var(--color-turquesa);
+    color: var(--color-morado-oscuro);
+
+    text-decoration: none;
+
+    transition: transform 0.2s ease;
+}
+
+.category-card__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 64px;
+    height: 64px;
+    flex-shrink: 0;
+}
+
+.category-card__icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+
+    filter: brightness(0) saturate(100%)
+            invert(7%) sepia(55%) saturate(1400%)
+            hue-rotate(250deg) brightness(35%) contrast(110%);
+}
+
+.category-card__content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+    min-width: 0;
+}
+
+.category-card__content h3 {
+    font-family: var(--font-heading);
+    font-size: var(--size-h3);
+    font-weight: 600;
+    color: var(--color-morado-oscuro);
+}
+
+.category-card__content p {
+    font-family: var(--font-body);
+    font-size: var(--size-small);
+    line-height: 1.4;
+    color: var(--color-morado-oscuro);
+}
+
+
+/* ---------- Tutoriales destacados ---------- */
+
+.tutoriales-featured {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+    width: 100%;
+}
+
+.tutoriales-featured__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-xl);
+    width: 100%;
+}
+
+.tutorial-card {
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+    overflow: hidden;
+
+    border-radius: 20px;
+
+    background-color: var(--color-turquesa);
+    color: var(--color-morado-oscuro);
+}
+
+/* Imagen */
+
+.tutorial-card__image-container {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+}
+
+.tutorial-card__image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Contenido */
+
+.tutorial-card__content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex: 1;
+
+    gap: var(--space-md);
+    padding: var(--space-lg);
+}
+
+.tutorial-card__title {
+    font-family: var(--font-heading);
+    font-size: var(--size-h3);
+    font-weight: 600;
+    line-height: 1.3;
+    color: var(--color-morado-oscuro);
+}
+
+.tutorial-card__description {
+    font-family: var(--font-body);
+    font-size: var(--size-body);
+    line-height: 1.5;
+    color: var(--color-morado-oscuro);
+}
+
+.tutorial-card__details {
+    font-family: var(--font-body);
+    font-size: var(--size-small);
+    line-height: 1.5;
+    color: var(--color-morado-oscuro);
+}
+
+.tutorial-card__more {
+    align-self: flex-end;
+    margin-top: auto;
+}
+
+.tutorial-card__more img {
+    width: 18px;
+    height: 18px;
+    filter: brightness(0) invert(1);
+}
+
+
+/* =====================================================
+   13. PÁGINA DE CATEGORÍA DE TUTORIALES
+===================================================== */
+
+.categoria-tutoriales-main {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2xl);
+
+    width: 100%;
+    max-width: 1400px;
+
+    margin: 0 auto;
+    padding: var(--space-md) var(--page-padding) var(--space-2xl);
+}
+
+.categoria-intro {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+    width: 100%;
+}
+
+.categoria-intro h1 {
+    font-family: var(--font-heading);
+    font-size: var(--size-h1);
+    font-weight: 600;
+    color: var(--color-claro);
+}
+
+.categoria-intro p {
+    max-width: 850px;
+
+    font-family: var(--font-body);
+    font-size: var(--size-body);
+    line-height: 1.6;
+    color: var(--color-claro);
+}
+
+.categoria-tutoriales {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+    width: 100%;
+}
+
+.categoria-tutoriales > h2 {
+    font-family: var(--font-heading);
+    font-size: var(--size-h4);
+    font-weight: 500;
+    color: var(--color-claro);
+}
+
+.categoria-tutoriales__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-xl);
+    width: 100%;
+}
+
+
+/* =====================================================
+   14. COMPONENTE COMPARTIDO: MIGAS DE PAN
+===================================================== */
+
+/*
+   .breadcrumb es la clase general para las páginas.
+   .tutorial-breadcrumb se conserva para no modificar
+   el HTML que ya existe en la página de tutorial.
+*/
+
+.breadcrumb,
+.tutorial-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: var(--space-sm);
+
+    min-width: 0;
+    overflow: hidden;
+
+    font-family: var(--font-body);
+    font-size: var(--size-small);
+    color: var(--color-claro);
+
+    white-space: nowrap;
+}
+
+.breadcrumb a,
+.tutorial-breadcrumb a {
+    flex-shrink: 0;
+    color: var(--color-claro);
+    text-decoration: none;
+}
+
+.breadcrumb span,
+.tutorial-breadcrumb span {
+    flex-shrink: 0;
+    opacity: 0.8;
+}
+
+.breadcrumb [aria-current="page"],
+.tutorial-breadcrumb [aria-current="page"] {
+    min-width: 0;
+    overflow: hidden;
+
+    color: var(--color-claro);
+    opacity: 1;
+
+    text-overflow: ellipsis;
+}
+
+
+/* =====================================================
+   15. PÁGINA DE DETALLE DE TUTORIAL
+===================================================== */
+
+.tutorial-detail-main {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xl);
+
+    width: 100%;
+    max-width: 1400px;
+
+    margin: 0 auto;
+    padding: var(--space-sm) var(--page-padding) var(--space-2xl);
+}
+
+
+/* ---------- Encabezado ---------- */
+
+.tutorial-detail-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: var(--space-xl);
+
+    width: 100%;
+}
+
+.tutorial-detail-header__info {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+    min-width: 0;
+}
+
+.tutorial-detail-title {
+    font-family: var(--font-heading);
+    font-size: var(--size-h1);
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--color-claro);
+}
+
+/* Etiquetas */
+
+.tutorial-detail-labels {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+}
+
+.tutorial-label {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 6px 16px;
+    border-radius: 999px;
+
+    background-color: var(--color-turquesa);
+    color: var(--color-morado-oscuro);
+
+    font-family: var(--font-heading);
+    font-size: var(--size-label);
+    font-weight: 500;
+}
+
+/* Botón guardar */
+
+.tutorial-save-button {
+    flex-shrink: 0;
+
+    padding: 12px 24px;
+
+    border: none;
+    border-radius: 999px;
+
+    background-color: var(--color-morado);
+    color: var(--color-claro);
+
+    font-family: var(--font-heading);
+    font-size: 16px;
+    font-weight: 500;
+
+    cursor: pointer;
+}
+
+
+/* ---------- Presentación del tutorial ---------- */
+
+.tutorial-overview {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
+    gap: var(--space-xl);
+
+    width: 100%;
+}
+
+/* Imagen */
+
+.tutorial-overview__image-container {
+    width: 100%;
+    overflow: hidden;
+
+    border-radius: 20px;
+    background-color: var(--color-morado);
+}
+
+.tutorial-overview__image {
+    display: block;
+
+    width: 100%;
+    aspect-ratio: 4 / 3;
+
+    object-fit: cover;
+}
+
+/* Información */
+
+.tutorial-overview__content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xl);
+    min-width: 0;
+}
+
+.tutorial-overview__description,
+.tutorial-overview__materials {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.tutorial-overview__content h2 {
+    font-family: var(--font-heading);
+    font-size: var(--size-h3);
+    font-weight: 600;
+    color: var(--color-claro);
+}
+
+.tutorial-overview__content p,
+.tutorial-overview__content li {
+    font-family: var(--font-body);
+    font-size: var(--size-body);
+    line-height: 1.7;
+    color: var(--color-claro);
+}
+
+.tutorial-overview__content ul {
+    padding-left: var(--space-lg);
+}
+
+
+/* ---------- Procedimiento ---------- */
+
+.tutorial-procedure {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+    width: 100%;
+}
+
+.tutorial-procedure > h2 {
+    font-family: var(--font-heading);
+    font-size: var(--size-h2);
+    font-weight: 600;
+    color: var(--color-claro);
+}
+
+.tutorial-procedure__grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--space-lg);
+}
+
+/* Tarjeta de procedimiento */
+
+.procedure-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+
+    border-radius: 20px;
+    background-color: var(--color-turquesa);
+}
+
+/* Imagen */
+
+.procedure-card__image-container {
+    width: 100%;
+    overflow: hidden;
+    background-color: var(--color-morado);
+}
+
+.procedure-card__image {
+    display: block;
+
+    width: 100%;
+    aspect-ratio: 4 / 3;
+
+    object-fit: cover;
+}
+
+/* Contenido */
+
+.procedure-card__content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-sm);
+
+    padding: var(--space-lg);
+}
+
+.procedure-card__number {
+    font-family: var(--font-heading);
+    font-size: var(--size-label);
+    font-weight: 600;
+    color: var(--color-morado-oscuro);
+}
+
+.procedure-card__title {
+    font-family: var(--font-heading);
+    font-size: var(--size-h4);
+    font-weight: 600;
+    line-height: 1.3;
+    color: var(--color-morado-oscuro);
+}
+
+.procedure-card__description {
+    font-family: var(--font-body);
+    font-size: var(--size-small);
+    line-height: 1.6;
+    color: var(--color-morado-oscuro);
+}
+
+
+/* ---------- Recomendaciones y fuente original ---------- */
+
+.tutorial-additional {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-lg);
+
+    width: 100%;
+}
+
+/* Recomendaciones */
+
+.tutorial-recommendations {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+
+    width: 100%;
+    max-width: 700px;
+    padding: var(--space-xl);
+
+    border: 1px solid rgba(27, 210, 227, 0.6);
+    border-radius: 20px;
+
+    background-color: transparent;
+    color: var(--color-claro);
+}
+
+.tutorial-recommendations h2 {
+    font-family: var(--font-heading);
+    font-size: var(--size-h3);
+    font-weight: 600;
+    color: var(--color-claro);
+}
+
+.tutorial-recommendations ul {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    padding-left: var(--space-lg);
+}
+
+.tutorial-recommendations li {
+    font-family: var(--font-body);
+    font-size: var(--size-body);
+    line-height: 1.7;
+    color: var(--color-claro);
+}
+
+/* Fuente original */
+
+.tutorial-source {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-sm);
+
+    width: 100%;
+    max-width: 700px;
+    padding: var(--space-lg);
+
+    border-radius: 20px;
+
+    background-color: var(--color-turquesa);
+    color: var(--color-morado-oscuro);
+}
+
+.tutorial-source h2 {
+    font-family: var(--font-heading);
+    font-size: var(--size-h3);
+    color: var(--color-morado-oscuro);
+}
+
+.tutorial-source p {
+    font-family: var(--font-body);
+    font-size: var(--size-body);
+    line-height: 1.5;
+    color: var(--color-morado-oscuro);
+}
+
+/* Enlace al tutorial original */
+
+.tutorial-source__link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    align-self: flex-end;
+    gap: var(--space-sm);
+
+    margin-top: var(--space-sm);
+    padding: 10px 20px;
+
+    border-radius: 999px;
+
+    background-color: var(--color-morado-oscuro);
+    color: var(--color-claro);
+
+    font-family: var(--font-heading);
+    font-size: var(--size-small);
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.tutorial-source__link img {
+    width: 18px;
+    height: 18px;
+    filter: brightness(0) invert(1);
+}
+
+
+/* =====================================================
+   16. ADAPTACIÓN RESPONSIVE
+===================================================== */
+
+/* ---------- Pantallas medianas ---------- */
+
+@media (max-width: 1100px) {
+
+    .tutorial-procedure__grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 1000px) {
+
+    .home-events__list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .tutoriales-categories__grid,
+    .tutoriales-featured__grid,
+    .categoria-tutoriales__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 850px) {
+
+    .tutorial-procedure__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+/* ---------- Tablets y celulares ---------- */
+
+@media (max-width: 700px) {
+
+    /* Encabezado general */
+
+    .site-header {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .site-header__brand {
+        font-size: 20px;
+    }
+
+    .site-header__actions {
+        justify-content: center;
+    }
+
+    /* Bienvenida */
+
+    .welcome-main {
+        min-height: auto;
+        padding-top: var(--space-2xl);
+        padding-bottom: var(--space-2xl);
+    }
+
+    .welcome__subtitle {
+        font-size: 26px;
+    }
+
+    .welcome__description {
+        font-size: var(--size-body);
+    }
+
+    /* Registro */
+
+    .register-header {
+        padding: var(--space-lg) var(--page-padding);
+    }
+
+    .register-main {
+        padding: var(--space-md) var(--page-padding) var(--space-xl);
+    }
+
+    .form-card {
+        padding: var(--space-lg);
+        border-radius: 20px;
+    }
+
+    .form__title {
+        font-size: 28px;
+    }
+
+    .form-label {
+        font-size: 20px;
+    }
+
+    /* Eventos */
+
+    .event-main {
+        padding-top: var(--space-lg);
+    }
+
+    .event-detail__image-container {
+        aspect-ratio: 16 / 9;
+    }
+
+    .event-detail__title {
+        font-size: 32px;
+    }
+
+    .event-detail__information {
+        flex-direction: column;
+        gap: var(--space-md);
+    }
+
+    .event-location__content {
+        grid-template-columns: 1fr;
+    }
+
+    .event-detail__section h2 {
+        font-size: 26px;
+    }
+
+    .home-events__list {
+        grid-template-columns: 1fr;
+    }
+
+    /* Tutoriales */
+
+    .tutoriales-main {
+        gap: var(--space-xl);
+        padding-top: var(--space-sm);
+    }
+
+    .tutoriales-filters {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: var(--space-md);
+    }
+
+    .tutoriales-filters__header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: var(--space-sm);
+    }
+
+    .tutoriales-filters__header .btn {
+        padding: 10px 16px;
+        min-height: 40px;
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+    .tutoriales-filters__options {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: var(--space-sm);
+    }
+
+    .filter-button {
+        padding: 10px 16px;
+        font-size: 12px;
+    }
+
+    /* Categorías de tutoriales */
+
+    .tutoriales-categories__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--space-md);
+    }
+
+    .category-card {
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        gap: var(--space-sm);
+
+        min-height: 150px;
+        padding: var(--space-md);
+    }
+
+    .category-card__icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .category-card__content h3 {
+        font-size: 18px;
+    }
+
+    .category-card__content p {
+        font-size: 12px;
+    }
+
+    /* Tarjetas de tutoriales */
+
+    .tutoriales-featured__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--space-md);
+    }
+
+    .tutorial-card__content {
+        gap: var(--space-sm);
+        padding: var(--space-md);
+    }
+
+    .tutorial-card__title {
+        font-size: 16px;
+    }
+
+    .tutorial-card__description {
+        font-size: 14px;
+    }
+
+    .tutorial-card__details {
+        font-size: 12px;
+    }
+
+    .tutorial-card__more {
+        align-self: flex-start;
+        padding: 10px 14px;
+        font-size: 12px;
+    }
+
+    /* Categoría de tutoriales */
+
+    .categoria-tutoriales-main {
+        gap: var(--space-xl);
+        padding-top: var(--space-sm);
+    }
+
+    .categoria-intro h1 {
+        font-size: var(--size-h2);
+    }
+
+    .categoria-tutoriales__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--space-md);
+    }
+
+    /* Detalle de tutorial */
+
+    .tutorial-detail-main {
+        gap: var(--space-xl);
+        padding: var(--space-sm) var(--page-padding) var(--space-2xl);
+    }
+
+    .tutorial-detail-header {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: center;
+        column-gap: var(--space-md);
+        row-gap: var(--space-lg);
+    }
+
+    .tutorial-detail-header__info {
+        display: contents;
+    }
+
+    .tutorial-detail-title {
+        grid-column: 1 / -1;
+        width: 100%;
+        min-width: 0;
+
+        font-size: var(--size-h2);
+        line-height: 1.25;
+    }
+
+    .tutorial-detail-labels {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    .tutorial-save-button {
+        grid-column: 2;
+        grid-row: 2;
+        justify-self: end;
+
+        padding: 10px 16px;
+        font-size: 14px;
+    }
+
+    /* Presentación del tutorial */
+
+    .tutorial-overview {
+        grid-template-columns: 1fr;
+        gap: var(--space-xl);
+    }
+
+    .tutorial-overview__image {
+        aspect-ratio: 16 / 9;
+    }
+
+    .tutorial-overview__content {
+        gap: var(--space-xl);
+    }
+
+    .tutorial-overview__description,
+    .tutorial-overview__materials {
+        gap: var(--space-md);
+    }
+
+    /* Procedimiento */
+
+    .tutorial-procedure {
+        gap: var(--space-lg);
+    }
+
+    .procedure-card__content {
+        padding: var(--space-lg);
+        gap: var(--space-sm);
+    }
+
+    /* Recomendaciones y fuente */
+
+    .tutorial-additional {
+        gap: var(--space-xl);
+    }
+
+    .tutorial-recommendations {
+        padding: var(--space-xl);
+    }
+
+    .tutorial-source {
+        padding: var(--space-xl);
+    }
+}
+
+
+/* ---------- Celulares ---------- */
+
+@media (max-width: 600px) {
+
+    :root {
+        --size-h1: 32px;
+        --size-h2: 26px;
+        --size-h3: 22px;
+        --size-h4: 18px;
+
+        --page-padding: 24px;
+    }
+
+    main {
+        padding: var(--page-padding);
+    }
+
+    /* Botones */
+
+    .btn {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+
+    .btn--small {
+        min-height: 36px;
+        padding: 8px 16px;
+        font-size: 12px;
+    }
+
+    /* Tarjetas-botón */
+
+    .card-button {
+        padding: var(--space-md);
+    }
+
+    .card-button__title {
+        font-size: 18px;
+    }
+
+    .card-button__description {
+        font-size: 14px;
+    }
+
+    /* Tarjetas generales */
+
+    .card {
+        padding: var(--space-md);
+    }
+
+    .card__title {
+        font-size: 18px;
+    }
+
+    .card__description {
+        font-size: 14px;
+    }
+
+    /* Formularios */
+
+    .form-card {
+        padding: var(--space-lg) var(--space-md);
+        border-radius: 20px;
+    }
+
+    .form {
+        gap: 20px;
+    }
+
+    .form-input {
+        min-height: 48px;
+        font-size: 16px;
+    }
+
+    /* Encabezado */
+
+    .site-header {
+        padding: 12px var(--page-padding);
+    }
+
+    .site-header__brand {
+        font-size: 20px;
+    }
+
+    /* Menú móvil general */
+
+    .menu-toggle {
+        display: inline-flex;
+    }
+
+    .menu-panel {
+        display: none;
+
+        position: fixed;
+        top: 0;
+        left: 0;
+
+        width: 100%;
+        height: 100vh;
+        height: 100dvh;
+
+        overflow-y: auto;
+        z-index: 100;
+
+        padding: 20px;
+    }
+
+    .menu-panel.is-open {
+        display: flex;
+    }
+
+    .menu-link {
+        padding: 12px;
+        font-size: 22px;
+    }
+
+    /* Página de inicio: encabezado */
+
+    .home-page .site-header {
+        position: relative;
+        z-index: 101;
+
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .home-page .menu-toggle {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 5px;
+
+        width: 44px;
+        height: 44px;
+        padding: 8px;
+
+        border: 1px solid rgba(251, 245, 252, 0.4);
+        border-radius: 12px;
+
+        background-color: transparent;
+        cursor: pointer;
+    }
+
+    .home-page .menu-toggle span {
+        display: block;
+
+        width: 22px;
+        height: 2px;
+
+        border-radius: 2px;
+        background-color: var(--color-claro);
+    }
+
+    /* Menú desplegable de inicio */
+
+    .home-page .menu-panel {
+        display: none;
+
+        position: absolute;
+        top: calc(100% + 8px);
+        left: var(--page-padding);
+        right: auto;
+
+        width: min(300px, calc(100vw - 32px));
+
+        flex-direction: column;
+        gap: var(--space-md);
+
+        padding: var(--space-lg);
+
+        border: 1px solid rgba(251, 245, 252, 0.2);
+        border-radius: 16px;
+
+        background-color: var(--color-morado);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+
+        z-index: 102;
+    }
+
+    .home-page .menu-panel[hidden] {
+        display: none !important;
+    }
+
+    .home-page .menu-panel.is-open {
+        display: flex;
+    }
+
+    .menu-panel__heading {
+        margin-bottom: var(--space-sm);
+
+        font-family: var(--font-heading);
+        font-size: var(--size-small);
+        font-weight: 600;
+        color: var(--color-claro);
+        text-transform: uppercase;
+    }
+
+    .home-page .menu-panel a {
+        display: block;
+        padding: 12px;
+        border-radius: 10px;
+
+        font-family: var(--font-heading);
+        font-size: 16px;
+        text-decoration: none;
+        color: var(--color-claro);
+
+        transition: color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .home-page .menu-panel a:active {
+        background-color: rgba(251, 245, 252, 0.15);
+    }
+
+    /* Colores de las categorías al interactuar */
+
+    .menu-link--tutoriales:hover,
+    .menu-link--tutoriales:focus-visible {
+        color: var(--color-morado-oscuro) !important;
+        background-color: var(--color-turquesa);
+    }
+
+    .menu-link--personajes:hover,
+    .menu-link--personajes:focus-visible {
+        color: var(--color-morado-oscuro) !important;
+        background-color: var(--color-fucsia);
+    }
+
+    .menu-link--tiendas:hover,
+    .menu-link--tiendas:focus-visible {
+        color: var(--color-morado-oscuro) !important;
+        background-color: var(--color-naranja);
+    }
+
+    /* Ocultar botones de categorías en inicio */
+
+    .home-page .home-categories {
+        display: none;
+    }
+
+    /* Tarjetas de evento */
+
+    .event-card__content {
+        padding: var(--space-lg);
+    }
+
+    /* Procedimiento del tutorial */
+
+    .tutorial-procedure__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .procedure-card {
+        flex-direction: row;
+        align-items: stretch;
+    }
+
+    .procedure-card__image-container {
+        width: 38%;
+        flex-shrink: 0;
+    }
+
+    .procedure-card__image {
+        height: 100%;
+        aspect-ratio: auto;
+        object-fit: cover;
+    }
+
+    .procedure-card__content {
+        flex: 1;
+        padding: var(--space-lg);
+    }
+
+    .procedure-card__title {
+        font-size: 16px;
+    }
+}
+
+
+
+/* =====================================================
+   17. PÁGINA DE PERSONAJES
+===================================================== */
+
+/* ---------- Contenido principal ---------- */
+
+.personajes-main {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2xl);
+
+    width: 100%;
+    max-width: 1400px;
+
+    margin: 0 auto;
+    padding: var(--space-md) var(--page-padding) var(--space-2xl);
+}
+
+
+/* ---------- Presentación ---------- */
+
+.personajes-intro {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+    width: 100%;
+}
+
+.personajes-intro h3 {
+    font-family: var(--font-heading);
+    font-size: var(--size-h3);
+    font-weight: 600;
+    color: var(--color-claro);
+}
+
+.personajes-intro p {
+    max-width: 850px;
+
+    font-family: var(--font-body);
+    font-size: var(--size-body);
+    line-height: 1.6;
+    color: var(--color-claro);
+}
+
+
+/* ---------- Buscador ---------- */
+
+.personajes-tools {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+    width: 100%;
+}
+
+.personajes-search {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+    width: 100%;
+}
+
+.personajes-search h4 {
+    font-family: var(--font-heading);
+    font-size: var(--size-h4);
+    font-weight: 600;
+    color: var(--color-claro);
+}
+
+.personajes-search__field {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+
+    width: 100%;
+    max-width: 600px;
+    min-height: 48px;
+
+    padding: 0 var(--space-md);
+
+    border: 1px solid var(--color-claro);
+    border-radius: 12px;
+
+    background-color: transparent;
+}
+
+.personajes-search__field img {
+    display: block;
+    width: 20px;
+    height: 20px;
+    flex: 0 0 20px;
+
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+}
+
+.personajes-search__field input[type="search"] {
+    flex: 1;
+
+    width: 100%;
+    min-width: 0;
+    height: 46px;
+
+    padding: 0;
+
+    border: none;
+    outline: none;
+
+    appearance: none;
+    -webkit-appearance: none;
+
+    background-color: transparent;
+    color: var(--color-claro);
+
+    font-family: var(--font-body);
+    font-size: var(--size-body);
+}
+
+.personajes-search__field input[type="search"]::placeholder {
+    color: var(--color-claro);
+    opacity: 0.7;
+}
+
+.personajes-search__field input[type="search"]::-webkit-search-decoration,
+.personajes-search__field input[type="search"]::-webkit-search-cancel-button,
+.personajes-search__field input[type="search"]::-webkit-search-results-button,
+.personajes-search__field input[type="search"]::-webkit-search-results-decoration {
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+
+/* ---------- Listado de personajes ---------- */
+
+.personajes-section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+    width: 100%;
+}
+
+.personajes-section__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-md);
+    width: 100%;
+}
+
+.personajes-section__header h4,
+.personajes-section__header span {
+    font-family: var(--font-heading);
+    font-size: var(--size-h4);
+    font-weight: 600;
+    color: var(--color-claro);
+}
+
+
+/* ---------- Cuadrícula ---------- */
+
+.personajes-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--space-xl);
+    width: 100%;
+}
+
+
+/* ---------- Tarjetas ---------- */
+
+.personaje-card {
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+    overflow: hidden;
+
+    border-radius: 20px;
+
+    background-color: var(--color-fucsia);
+    color: var(--color-morado-oscuro);
+
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.personaje-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.personaje-card__link {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+
+    color: inherit;
+    text-decoration: none;
+}
+
+
+/* Imagen */
+
+.personaje-card__image-container {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    background-color: var(--color-claro);
+}
+
+.personaje-card__image {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.3s ease;
+}
+
+.personaje-card:hover .personaje-card__image {
+    transform: scale(1.04);
+}
+
+
+/* Contenido */
+
+.personaje-card__content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+
+    gap: var(--space-sm);
+    padding: var(--space-lg);
+}
+
+.personaje-card__name {
+    font-family: var(--font-heading);
+    font-size: var(--size-h4);
+    font-weight: 600;
+    line-height: 1.3;
+
+    color: var(--color-morado-oscuro);
+}
+
+.personaje-card__works {
+    font-family: var(--font-body);
+    font-size: var(--size-small);
+    line-height: 1.5;
+
+    color: var(--color-morado-oscuro);
+}
+
+
+/* ---------- Mensajes ---------- */
+
+.personajes-empty,
+.personajes-error {
+    width: 100%;
+
+    font-family: var(--font-body);
+    font-size: var(--size-body);
+    line-height: 1.5;
+
+    color: var(--color-claro);
+}
+
+
+/* ---------- Paginación ---------- */
+
+.personajes-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-lg);
+
+    width: 100%;
+    margin-top: var(--space-lg);
+}
+
+.personajes-pagination button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: transparent;
+    color: var(--color-claro);
+
+    font-size: 24px;
+    line-height: 1;
+
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.personajes-pagination button:hover:not(:disabled) {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.personajes-pagination button:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+.personajes-pagination button img {
+    width: 24px;
+    height: 24px;
+    filter: brightness(0) invert(1);
+}
+
+.personajes-pagination span {
+    font-family: var(--font-body);
+    font-size: var(--size-body);
+    color: var(--color-claro);
+}
+
+
+/* =====================================================
+   RESPONSIVE: PERSONAJES
+===================================================== */
+
+@media (max-width: 1000px) {
+
+    .personajes-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .personajes-main {
+        gap: var(--space-xl);
+        padding-top: var(--space-sm);
+    }
+
+    .personajes-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--space-sm);
+    }
+
+    .personaje-card__content {
+        padding: var(--space-sm);
+    }
+
+    .personaje-card__name {
+        font-size: 14px;
+    }
+
+    .personaje-card__works {
+        font-size: 11px;
+    }
+
+}
+
+
+
+
+/* ========================================
+   PÁGINA DE DETALLE DEL PERSONAJE
+======================================== */
+
+/* CONTENIDO PRINCIPAL */
+
+.personaje-main {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xl);
+
+    width: 90%;
+    max-width: 1200px;
+
+    margin: var(--space-xl) auto;
+    min-width: 0;
+}
+
+.personaje-main,
+.personaje-main * {
+    box-sizing: border-box;
+}
+
+.personaje-main img {
+    display: block;
+    max-width: 100%;
+}
+
+
+/* RUTA DE NAVEGACIÓN */
+
+.personaje-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    font-family: var(--font-body);
+    font-size: 14px;
+    color: var(--color-claro);
+}
+
+.personaje-breadcrumb a {
+    color: var(--color-fucsia);
+    text-decoration: none;
+}
+
+.personaje-breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.personaje-breadcrumb span:last-child {
+    opacity: 0.8;
+}
+
+
+/* ENCABEZADO DEL PERSONAJE */
+
+.personaje-encabezado {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-lg);
+}
+
+.personaje-encabezado__contenido {
+    min-width: 0;
+}
+
+.personaje-encabezado__contenido h1 {
+    margin: 0 0 var(--space-xs);
+
+    font-family: var(--font-heading);
+    font-size: var(--size-h1);
+    font-weight: 700;
+
+    color: var(--color-claro);
+}
+
+.personaje-encabezado__contenido p {
+    margin: 0;
+
+    font-family: var(--font-body);
+    font-size: 16px;
+
+    color: var(--color-claro);
+    opacity: 0.85;
+}
+
+.personaje-guardar {
+    flex-shrink: 0;
+
+    padding: 12px 22px;
+
+    border: none;
+    border-radius: 30px;
+
+    background-color: var(--color-fucsia);
+    color: var(--color-claro);
+
+    font-family: var(--font-body);
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.personaje-guardar:hover {
+    background-color: var(--color-morado);
+    transform: translateY(-2px);
+}
+
+
+/* TÍTULOS DE SECCIÓN */
+
+.personaje-introduccion > h3,
+.personaje-apariencias > h3 {
+    margin: 0 0 var(--space-lg);
+
+    font-family: var(--font-heading);
+    font-size: var(--size-h3);
+    font-weight: 600;
+
+    color: var(--color-claro);
+}
+
+.personaje-main h4 {
+    font-family: var(--font-heading);
+    font-size: var(--size-h4);
+    font-weight: 600;
+
+    color: var(--color-claro);
+}
+
+
+/* INTRODUCCIÓN GENERAL */
+
+.personaje-introduccion {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xl);
+}
+
+.personaje-introduccion__principal {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: stretch;
+    gap: var(--space-xl);
+}
+
+
+/* TARJETA FUCSIA DEL PERSONAJE */
+
+.personaje-introduccion__card {
+    display: flex;
+    align-items: center;
+    gap: var(--space-lg);
+
+    min-width: 0;
+    overflow: hidden;
+
+    padding: var(--space-lg);
+
+    border-radius: 20px;
+    background-color: var(--color-fucsia);
+}
+
+.personaje-introduccion__imagen {
+    width: 42%;
+    max-width: 42%;
+    flex-shrink: 0;
+}
+
+.personaje-introduccion__imagen img {
+    width: 100%;
+    height: 250px;
+
+    border-radius: 14px;
+
+    object-fit: cover;
+}
+
+.personaje-introduccion__datos {
+    min-width: 0;
+}
+
+.personaje-introduccion__datos h4 {
+    margin: 0 0 var(--space-sm);
+    color: var(--color-claro);
+}
+
+.personaje-introduccion__datos p {
+    margin: 0;
+
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.6;
+
+    color: var(--color-claro);
+}
+
+
+/* HISTORIA */
+
+.personaje-introduccion__historia {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+}
+
+.personaje-introduccion__historia h4,
+.personaje-contexto h4 {
+    margin: 0 0 var(--space-sm);
+}
+
+.personaje-introduccion__historia p,
+.personaje-contexto p {
+    margin: 0;
+
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.7;
+
+    color: var(--color-claro);
+}
+
+
+/* CONTEXTO Y MOTIVACIONES */
+
+.personaje-contexto {
+    padding: var(--space-lg);
+
+    border-left: 4px solid var(--color-fucsia);
+    border-radius: 0 12px 12px 0;
+
+    background-color: rgba(255, 255, 255, 0.06);
+}
+
+
+/* APARIENCIAS */
+
+.personaje-apariencias {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xl);
+}
+
+.personaje-apariencia {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+
+    margin-bottom: var(--space-xl);
+}
+
+.personaje-apariencia > h3 {
+    margin: 0;
+
+    font-family: var(--font-heading);
+    font-size: var(--size-h3);
+    font-weight: 600;
+
+    color: var(--color-claro);
+}
+
+
+/* IMAGEN PRINCIPAL DE CADA APARIENCIA */
+
+.personaje-apariencia__imagen {
+    width: 100%;
+    height: 320px;
+
+    overflow: hidden;
+    border-radius: 20px;
+
+    background-color: rgba(255, 255, 255, 0.06);
+}
+
+.personaje-apariencia__imagen img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+}
+
+
+/* DESCRIPCIÓN DE CADA ETAPA */
+
+.personaje-apariencia__descripcion {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.personaje-apariencia h4 {
+    margin: 0 0 var(--space-sm);
+}
+
+.personaje-apariencia__descripcion p {
+    margin: 0;
+
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.7;
+
+    color: var(--color-claro);
+}
+
+
+/* CARACTERÍSTICAS FÍSICAS */
+
+.personaje-caracteristicas {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.personaje-caracteristicas__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-md);
+}
+
+
+/* TARJETAS FUCSIAS DE INFORMACIÓN */
+
+.personaje-info-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+
+    min-width: 0;
+    overflow: hidden;
+
+    padding: var(--space-lg);
+
+    border-radius: 18px;
+
+    background-color: var(--color-fucsia);
+    color: var(--color-claro);
+}
+
+.personaje-info-card h4 {
+    margin: 0;
+    color: var(--color-claro);
+}
+
+.personaje-info-card p {
+    margin: 0;
+
+    font-family: var(--font-body);
+    font-size: 15px;
+    line-height: 1.6;
+
+    color: var(--color-claro);
+}
+
+.personaje-info-card img {
+    width: 100%;
+    height: 180px;
+
+    margin-bottom: var(--space-sm);
+
+    border-radius: 12px;
+
+    object-fit: cover;
+}
+
+
+/* VESTIMENTA Y ACCESORIOS */
+
+.personaje-vestimenta {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.personaje-vestimenta__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-md);
+}
+
+
+/* PERSONALIDAD Y COMPORTAMIENTO */
+
+.personaje-personalidad {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.personaje-personalidad__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-lg);
+}
+
+.personaje-personalidad__bloque {
+    min-width: 0;
+}
+
+.personaje-personalidad__bloque h4 {
+    margin: 0 0 var(--space-sm);
+}
+
+.personaje-personalidad__bloque p {
+    margin: 0;
+
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.7;
+
+    color: var(--color-claro);
+}
+
+
+/* EXPRESIONES */
+
+.personaje-expresiones {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.personaje-expresiones__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-md);
+}
+
+
+/* MENSAJES DE CARGA Y ERROR */
+
+.personaje-mensaje {
+    padding: var(--space-lg);
+
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.5;
+
+    color: var(--color-claro);
+}
+
+
+/* ========================================
+   DISEÑO RESPONSIVE
+======================================== */
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .personaje-introduccion__principal {
+        grid-template-columns: 1fr;
+    }
+
+    .personaje-caracteristicas__grid,
+    .personaje-expresiones__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+
+    .personaje-main {
+        width: calc(100% - 32px);
+        max-width: 100%;
+        margin: var(--space-lg) auto;
+    }
+
+    .personaje-encabezado {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: var(--space-md);
+    }
+
+    .personaje-encabezado__contenido h1 {
+        font-size: 30px;
+        overflow-wrap: anywhere;
+    }
+
+    .personaje-introduccion__card {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .personaje-introduccion__imagen {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .personaje-introduccion__imagen img {
+        height: 260px;
+        object-fit: contain;
+    }
+
+    .personaje-introduccion__datos {
+        width: 100%;
+    }
+
+    .personaje-apariencia__imagen {
+        height: 230px;
+    }
+
+    .personaje-caracteristicas__grid,
+    .personaje-vestimenta__grid,
+    .personaje-personalidad__grid,
+    .personaje-expresiones__grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .personaje-info-card {
+        width: 100%;
+    }
+
+    .personaje-info-card img {
+        height: 200px;
+        object-fit: contain;
+    }
+
+    .personaje-guardar {
+        padding: 10px 18px;
+    }
+
+}
+
+
+/* ========================================
+   AJUSTES DEL DETALLE DE PERSONAJES
+======================================== */
+
+/* Misma estructura general que detalle de tutoriales */
+
+.personaje-main {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xl);
+
+    width: 100%;
+    max-width: 1400px;
+
+    margin: 0 auto;
+    padding: var(--space-sm) var(--page-padding) var(--space-2xl);
+}
+
+/* Migas de pan */
+
+.personaje-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+
+    margin: 0;
+
+    font-family: var(--font-body);
+    font-size: var(--size-small);
+    color: var(--color-claro);
+}
+
+.personaje-breadcrumb a {
+    color: var(--color-fucsia);
+    text-decoration: none;
+}
+
+/* Encabezado */
+
+.personaje-encabezado {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: var(--space-xl);
+
+    width: 100%;
+    margin: 0;
+}
+
+.personaje-encabezado__contenido {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+    min-width: 0;
+}
+
+.personaje-encabezado__contenido h1 {
+    font-size: var(--size-h1);
+    line-height: 1.2;
+}
+
+/* Botón guardar: morado, no fucsia */
+
+.personaje-guardar {
+    flex-shrink: 0;
+
+    padding: 12px 24px;
+
+    border: none;
+    border-radius: 999px;
+
+    background-color: var(--color-morado);
+    color: var(--color-claro);
+
+    font-family: var(--font-heading);
+    font-size: 16px;
+    font-weight: 500;
+
+    cursor: pointer;
+}
+
+.personaje-guardar:hover {
+    background-color: var(--color-fucsia);
+}
+
+/* Secciones generales */
+
+.personaje-introduccion,
+.personaje-apariencias {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+
+    width: 100%;
+    margin: 0;
+}
+
+.personaje-introduccion__principal {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: var(--space-xl);
+}
+
+/* Historia y contexto: sin fondo fucsia */
+
+.personaje-introduccion__historia,
+.personaje-contexto {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+
+    background-color: transparent;
+    border: none;
+}
+
+.personaje-introduccion__historia p,
+.personaje-contexto p {
+    line-height: 1.7;
+}
+
+/* Tarjetas fucsias únicamente */
+
+.personaje-introduccion__card,
+.personaje-info-card {
+    background-color: var(--color-fucsia);
+}
+
+/* Apariencias */
+
+.personaje-apariencia {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+
+    width: 100%;
+    margin: 0 0 var(--space-xl);
+}
+
+.personaje-apariencia > h3 {
+    margin: 0;
+}
+
+.personaje-apariencia__obra {
+    color: var(--color-claro);
+    opacity: 0.8;
+}
+
+.personaje-apariencia__imagen {
+    width: 100%;
+    height: 360px;
+    margin: 0;
+
+    overflow: hidden;
+    border-radius: 20px;
+
+    background-color: var(--color-morado);
+}
+
+.personaje-apariencia__imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.personaje-apariencia__descripcion {
+    margin: 0;
+
+    font-family: var(--font-body);
+    font-size: var(--size-body);
+    line-height: 1.7;
+    color: var(--color-claro);
+}
+
+/* Secciones internas */
+
+.personaje-subseccion {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+
+    width: 100%;
+}
+
+.personaje-subseccion > h4 {
+    margin: 0;
+}
+
+/* Tarjetas de información */
+
+.personaje-info-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+
+    min-width: 0;
+    overflow: hidden;
+
+    padding: var(--space-lg);
+    border-radius: 20px;
+
+    color: var(--color-morado-oscuro);
+}
+
+.personaje-info-card h4 {
+    color: var(--color-morado-oscuro);
+}
+
+.personaje-info-card p {
+    color: var(--color-morado-oscuro);
+    line-height: 1.6;
+}
+
+.personaje-info-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    object-position: center;
+}
+
+/* Distribución */
+
+.personaje-caracteristicas__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-md);
+}
+
+.personaje-vestimenta__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-md);
+}
+
+.personaje-expresiones__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-md);
+}
+
+/* Celulares y tablets */
+
+@media (max-width: 900px) {
+
+    .personaje-introduccion__principal {
+        grid-template-columns: 1fr;
+    }
+
+    .personaje-caracteristicas__grid,
+    .personaje-expresiones__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .personaje-main {
+        padding: var(--space-sm) 16px var(--space-xl);
+    }
+
+    .personaje-encabezado {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .personaje-encabezado__contenido h1 {
+        font-size: 30px;
+    }
+
+    .personaje-introduccion__card {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .personaje-introduccion__card img {
+        width: 100%;
+        height: 300px;
+        object-fit: contain;
+        object-position: center;
+    }
+
+    .personaje-introduccion__imagen {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .personaje-introduccion__imagen img {
+        height: 260px;
+        object-fit: contain;
+    }
+
+    .personaje-apariencia__imagen {
+        height: 240px;
+    }
+
+    .personaje-caracteristicas__grid,
+    .personaje-vestimenta__grid,
+    .personaje-expresiones__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .personaje-info-card {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-sm);
+
+        min-width: 0;
+        overflow: hidden;
+
+        padding: var(--space-lg);
+        border-radius: 20px;
+
+        background-color: transparent;
+        color: var(--color-claro);
+    }
+    /* Solo las tarjetas que tienen imagen */
+
+    .personaje-info-card--con-imagen {
+        background-color: var(--color-fucsia);
+    }
+
+    .personaje-info-card--con-imagen h4,
+    .personaje-info-card--con-imagen p {
+        color: var(--color-morado-oscuro);
+    }
+
+}
+.personaje-breadcrumb a {
+    color: var(--color-claro);
+}
+
+.personaje-guardar,
+.personaje-guardar:hover {
+    background-color: var(--color-morado);
+}
+
+/* CORRECCIÓN DE TEXTO E IMÁGENES DE PERSONAJES */
+
+.personaje-info-card {
+    background-color: transparent;
+    color: var(--color-claro);
+}
+
+.personaje-info-card h4,
+.personaje-info-card p {
+    color: var(--color-claro);
+}
+
+/* Solo las tarjetas con imagen tendrán fondo fucsia */
+
+.personaje-info-card--con-imagen {
+    background-color: var(--color-fucsia);
+}
+
+.personaje-info-card--con-imagen h4,
+.personaje-info-card--con-imagen p {
+    color: var(--color-morado-oscuro);
+}
+
+/* Mostrar las imágenes completas */
+
+.personaje-info-card img,
+.personaje-apariencia__imagen img,
+.personaje-introduccion__imagen img {
+    object-fit: contain;
+    object-position: center;
+}
+
+/* ========================================
+   AJUSTES DE LECTURA - ESCRITORIO
+======================================== */
+
+@media (min-width: 901px) {
+
+    /* PERSONALIDAD E INTERPRETACIÓN LADO A LADO */
+
+    .personaje-personalidad__grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--space-xl);
+    }
+
+    .personaje-personalidad__bloque p {
+        max-width: 65ch;
+        line-height: 1.7;
+    }
+
+
+    /* IMAGEN Y DESCRIPCIÓN DE CADA APARIENCIA */
+
+    .personaje-apariencia {
+        display: grid;
+        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+        align-items: center;
+        column-gap: var(--space-xl);
+        row-gap: var(--space-md);
+    }
+
+    /* Título y nombre de la obra ocupan todo el ancho */
+
+    .personaje-apariencia > h3,
+    .personaje-apariencia__obra {
+        grid-column: 1 / -1;
+    }
+
+    /* Imagen a la izquierda */
+
+    .personaje-apariencia__imagen {
+        grid-column: 1;
+        grid-row: auto;
+        width: 100%;
+        height: 340px;
+    }
+
+    /* Descripción a la derecha */
+
+    .personaje-apariencia__descripcion {
+        grid-column: 2;
+        max-width: 65ch;
+        line-height: 1.7;
+    }
+
+    /* Las demás secciones ocupan todo el ancho */
+
+    .personaje-apariencia > :not(h3):not(.personaje-apariencia__obra):not(.personaje-apariencia__imagen):not(.personaje-apariencia__descripcion) {
+        grid-column: 1 / -1;
+    }
+
+
+    /* HISTORIA Y CONTEXTO */
+
+    .personaje-introduccion__historia p,
+    .personaje-contexto p {
+        max-width: 65ch;
+        line-height: 1.7;
+    }
+
+}
+

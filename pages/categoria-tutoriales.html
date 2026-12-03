@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pelucas | COSPACE</title>
+
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+
+<body class="home-page categoria-tutoriales-page">
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <div class="home-header__left">
+
+            <button
+                class="menu-toggle"
+                type="button"
+                aria-label="Abrir menú de navegación"
+                aria-expanded="false"
+                aria-controls="menu-principal"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <a class="site-header__brand" href="inicio.html">
+                COSPACE
+            </a>
+
+        </div>
+
+        <nav class="menu-panel" id="menu-principal"
+            aria-label="Menú principal" hidden>
+
+            <a class="menu-panel__home" href="inicio.html">
+                Inicio
+            </a>
+
+            <div class="menu-panel__categories">
+
+                <p class="menu-panel__heading">Categorías</p>
+
+                <a class="menu-link menu-link--tutoriales" href="tutoriales.html">
+                    Tutoriales
+                </a>
+
+                <a class="menu-link menu-link--personajes" href="personajes.html">
+                    Personajes
+                </a>
+
+                <a class="menu-link menu-link--tiendas" href="tiendas.html">
+                    Tiendas y Cosmakers
+                </a>
+
+            </div>
+
+        </nav>
+
+        <div class="home-header__profile">
+
+            <a class="icon-button" href="perfil.html" aria-label="Mi perfil">
+                <img src="../assets/icons/circle-user-round.svg" alt="">
+            </a>
+
+            <button class="icon-button" type="button" aria-label="Abrir menú de perfil">
+                <img src="../assets/icons/chevron-down.svg" alt="">
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- Contenido principal -->
+    <main class="categoria-tutoriales-main">
+
+        <!-- Migas de pan -->
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+
+            <a href="tutoriales.html">Tutoriales</a>
+
+            <span>/</span>
+
+            <span id="categoria-breadcrumb" aria-current="page">Pelucas</span>
+
+        </nav>
+
+
+        <!-- Presentación de la categoría -->
+        <section class="categoria-intro">
+
+            <h1 id="categoria-titulo">Pelucas</h1>
+
+            <p id="categoria-descripcion">
+                Aprende a cuidar, modificar y estilizar pelucas
+                para conseguir el aspecto que buscas.
+            </p>
+
+        </section>
+        
+        <!-- Búsqueda y filtros -->
+        <section class="tutoriales-tools">
+
+            <!-- Buscador -->
+            <div class="tutoriales-search">
+
+                <div class="tutoriales-search__field">
+
+                    <img src="../assets/icons/search.svg" alt="">
+
+                    <input
+                        type="search"
+                        id="buscar-tutorial"
+                        placeholder="Buscar tutoriales"
+                        aria-label="Buscar tutoriales"
+                    >
+
+                </div>
+
+            </div>
+
+            <!-- Filtros -->
+            <div class="tutoriales-filters">
+
+                <div class="tutoriales-filters__header">
+
+                    <h4>Dificultad</h4>
+
+                    <button
+                        class="btn btn--purple"
+                        id="limpiar-filtros"
+                        type="button"
+                    >
+                        Limpiar filtros
+                    </button>
+
+                </div>
+
+                <div class="tutoriales-filters__options">
+
+                    <button
+                        class="filter-button"
+                        type="button"
+                        data-difficulty="principiante"
+                    >
+                        Principiante
+                    </button>
+
+                    <button
+                        class="filter-button"
+                        type="button"
+                        data-difficulty="intermedio"
+                    >
+                        Intermedio
+                    </button>
+
+                    <button
+                        class="filter-button"
+                        type="button"
+                        data-difficulty="avanzado"
+                    >
+                        Avanzado
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Listado de tutoriales -->
+        <section class="categoria-tutoriales">
+
+            <h2 id="categoria-listado-titulo">Tutoriales de pelucas</h2>
+
+            <div class="categoria-tutoriales__grid" id="tutoriales-lista">
+
+                <!-- Las tarjetas se cargarán desde tutoriales.json -->
+
+            </div>
+
+        </section>
+
+
+        <!-- Plantilla de las tarjetas -->
+        <template id="tutorial-template">
+
+            <article class="tutorial-card">
+
+                <div class="tutorial-card__image-container">
+                    <img class="tutorial-card__image" src="" alt="">
+                </div>
+
+                <div class="tutorial-card__content">
+
+                    <h3 class="tutorial-card__title"></h3>
+
+                    <p class="tutorial-card__details"></p>
+
+                    <a class="btn btn--purple tutorial-card__more" href="#">
+                        Ver tutorial
+                        <img src="../assets/icons/circle-arrow-right.svg" alt="">
+                    </a>
+
+                </div>
+
+            </article>
+
+        </template>
+
+    </main>
+
+    <script src="../js/menu.js"></script>
+    <script src="../js/categoria-tutoriales.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personaje | COSPACE</title>
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+
+<body class="home-page personaje-page">
+
+    <!-- HEADER UNIVERSAL -->
+    <header class="site-header">
+
+        <div class="home-header__left">
+
+            <button class="menu-toggle"
+                    type="button"
+                    aria-label="Abrir menú"
+                    aria-expanded="false"
+                    aria-controls="menu-principal">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <a class="site-header__brand" href="inicio.html">COSPACE</a>
+
+        </div>
+
+        <nav class="menu-panel"
+             id="menu-principal"
+             aria-label="Menú principal"
+             hidden>
+
+            <a class="menu-panel__home" href="inicio.html">Inicio</a>
+
+            <div class="menu-panel__categories">
+
+                <p class="menu-panel__heading">Categorías</p>
+
+                <a class="menu-link menu-link--tutoriales"
+                   href="tutoriales.html">Tutoriales</a>
+
+                <a class="menu-link menu-link--personajes"
+                   href="personajes.html">Personajes</a>
+
+                <a class="menu-link menu-link--tiendas"
+                   href="tiendas.html">Tiendas y Cosmakers</a>
+
+            </div>
+
+        </nav>
+
+        <div class="home-header__profile">
+
+            <a class="icon-button"
+               href="perfil.html"
+               aria-label="Mi perfil">
+                <img src="../assets/icons/circle-user-round.svg" alt="">
+            </a>
+
+            <button class="icon-button"
+                    type="button"
+                    aria-label="Abrir menú de perfil">
+                <img src="../assets/icons/chevron-down.svg" alt="">
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- CONTENIDO DEL PERSONAJE -->
+    <main class="personaje-main">
+
+        <!-- RUTA DE NAVEGACIÓN -->
+        <nav class="personaje-breadcrumb" aria-label="Ruta de navegación">
+
+            <a href="personajes.html">Personajes</a>
+
+            <span aria-hidden="true">›</span>
+
+            <span id="personaje-ruta">Personaje</span>
+
+        </nav>
+
+
+        <!-- ENCABEZADO -->
+        <section class="personaje-encabezado">
+
+            <div class="personaje-encabezado__contenido">
+
+                <h1 id="personaje-nombre">Nombre del personaje</h1>
+
+                <p id="personaje-obras"></p>
+
+            </div>
+
+            <button class="personaje-guardar"
+                    id="guardar-personaje"
+                    type="button">
+                Guardar
+            </button>
+
+        </section>
+
+
+        <!-- INTRODUCCIÓN GENERAL -->
+        <section class="personaje-introduccion">
+
+            <h3>Introducción general</h3>
+
+            <div class="personaje-introduccion__principal">
+
+                <!-- TARJETA DEL PERSONAJE -->
+                <div class="personaje-introduccion__card">
+
+                    <div class="personaje-introduccion__imagen">
+
+                        <img id="personaje-imagen"
+                             src=""
+                             alt="">
+
+                    </div>
+
+                    <div class="personaje-introduccion__datos">
+
+                        <h4 id="personaje-nombre-card"></h4>
+
+                        <p id="personaje-obras-card"></p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- HISTORIA -->
+                <div class="personaje-introduccion__historia">
+
+                    <h4>Breve descripción de su historia</h4>
+
+                    <p id="personaje-descripcion"></p>
+
+                </div>
+
+            </div>
+
+
+            <!-- CONTEXTO Y MOTIVACIONES -->
+            <div class="personaje-contexto">
+
+                <h4>Contexto y motivaciones</h4>
+
+                <p id="personaje-contexto"></p>
+
+            </div>
+
+        </section>
+
+
+        <!-- APARIENCIAS -->
+        <section class="personaje-apariencias">
+
+            <h3>Apariencias del personaje</h3>
+
+            <div id="personaje-detalles">
+
+                <p class="personaje-mensaje">
+                    Cargando información del personaje...
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- MENSAJE PARA ERRORES -->
+        <p id="personaje-error"
+           class="personaje-mensaje"
+           hidden>
+        </p>
+
+    </main>
+
+
+    <!-- SCRIPTS -->
+    <script src="../js/menu.js"></script>
+    <script src="../js/personaje.js"></script>
+
+</body>
+</html>

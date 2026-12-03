@@ -1,0 +1,409 @@
+
+{
+  "tutoriales": [
+    {
+      "slug": "mejorar-aspecto-peluca-economica",
+      "titulo": "Cómo mejorar el aspecto de una peluca económica",
+      "categoria": "pelucas",
+      "dificultad": "principiante",
+      "imagen": "peluca-economica-portada.jpeg",
+      "descripcion": "Aprende a mejorar el aspecto de una peluca económica mediante algunos cuidados sencillos. En este tutorial se muestra cómo reforzar su estructura interior, lavar las fibras, suavizarlas y reducir el exceso de brillo para conseguir un acabado más natural.",
+      "materiales": [
+        "Una peluca económica",
+        "Un gorro o malla para peluca",
+        "Pistola de silicona y barras de silicona, pegamento UHU o máquina de coser (opciones alternativas)",
+        "Agua",
+        "Jabón líquido verde para lavar platos",
+        "Suavizante de ropa",
+        "Un peine",
+        "Talco"
+      ],
+      "procedimiento": [
+        {
+          "paso": 1,
+          "titulo": "Refuerza la estructura interior",
+          "imagen": "peluca-reforzar-estructura.jpeg",
+          "descripcion": "Comienza acomodando las costuras interiores de la peluca y fíjalas al gorro o malla para la cabeza. Puedes utilizar una pistola de silicona, pegamento UHU o coserlas a máquina. Elige solamente uno de estos métodos."
+        },
+        {
+          "paso": 2,
+          "titulo": "Prepara el lavado",
+          "imagen": "peluca-preparar-lavado.jpeg",
+          "descripcion": "Prepara un recipiente con agua y añade jabón líquido verde para lavar platos. Mezcla suavemente para distribuir el producto."
+        },
+        {
+          "paso": 3,
+          "titulo": "Deja remojar la peluca",
+          "imagen": "peluca-remojar-jabon.jpeg",
+          "descripcion": "Sumerge la peluca en el agua con jabón y déjala remojando durante aproximadamente dos horas."
+        },
+        {
+          "paso": 4,
+          "titulo": "Enjuaga y retira el exceso de agua",
+          "imagen": "peluca-enjuagar.jpeg",
+          "descripcion": "Transcurrido el tiempo, enjuaga la peluca con agua y exprímela cuidadosamente para retirar el exceso, sin retorcer las fibras."
+        },
+        {
+          "paso": 5,
+          "titulo": "Aplica suavizante",
+          "imagen": "peluca-aplicar-suavizante.jpeg",
+          "descripcion": "Prepara nuevamente un recipiente con agua y añade suavizante de ropa. Introduce la peluca y déjala reposar durante aproximadamente dos horas."
+        },
+        {
+          "paso": 6,
+          "titulo": "Retira el exceso de agua",
+          "imagen": "peluca-retirar-suavizante.jpeg",
+          "descripcion": "Cuando haya transcurrido el tiempo de reposo, retira la peluca y exprímela cuidadosamente. En este paso no debes enjuagarla nuevamente."
+        },
+        {
+          "paso": 7,
+          "titulo": "Desenreda las fibras",
+          "imagen": "peluca-desenredar.jpeg",
+          "descripcion": "Comienza a desenredar la peluca desde las puntas y avanza poco a poco hacia las raíces. Hazlo con cuidado para evitar tirar de las fibras y provocar daños."
+        },
+        {
+          "paso": 8,
+          "titulo": "Deja secar la peluca",
+          "imagen": "peluca-secado.jpeg",
+          "descripcion": "Deja secar la peluca al aire libre o utiliza una secadora con aire frío. Evita el aire caliente para no dañar las fibras sintéticas."
+        },
+        {
+          "paso": 9,
+          "titulo": "Reduce el exceso de brillo",
+          "imagen": "peluca-aplicar-talco.jpeg",
+          "descripcion": "Coloca un poco de talco sobre un peine y distribúyelo suavemente entre las fibras de la peluca. Esto ayudará a disminuir el brillo artificial y conseguir un acabado más natural."
+        }
+      ],
+      "recomendaciones": [
+        "Manipula la peluca con cuidado, especialmente cuando esté mojada, para evitar enredos o daños en las fibras.",
+        "Al desenredarla, comienza siempre por las puntas y avanza progresivamente hacia las raíces.",
+        "Evita utilizar aire caliente, ya que podría dañar las fibras sintéticas.",
+        "Antes de aplicar jabón o suavizante en toda la peluca, prueba el procedimiento en una pequeña sección poco visible.",
+        "Utiliza el talco en pequeñas cantidades para evitar que se acumule sobre las fibras.",
+        "Comprueba las indicaciones de cuidado del fabricante, ya que no todas las pelucas admiten los mismos tratamientos."
+      ],
+      "fuente": {
+        "plataforma": "TikTok",
+        "creador": "@makeuplaubel",
+        "url": "https://vt.tiktok.com/ZSsVCM459/"
+      },
+      "destacado": true
+    },
+    {
+      "slug": "confeccionar-haori",
+      "titulo": "Cómo confeccionar un haori",
+      "categoria": "prendas",
+      "dificultad": "intermedio",
+      "imagen": "haori-portada.jpeg",
+      "descripcion": "Aprende a confeccionar un haori a partir de una pieza de tela. El tutorial explica cómo tomar las medidas, trazar y cortar las piezas, coser los costados y elaborar la banda del cuello para conseguir una prenda inspirada en la vestimenta japonesa.",
+      "materiales": [
+        "Tela",
+        "Cinta métrica",
+        "Tiza o marcador para tela",
+        "Tijeras para tela",
+        "Máquina de coser e hilo",
+        "Plancha",
+        "Botones o cordones decorativos (opcionales)"
+      ],
+      "procedimiento": [
+        {
+          "paso": 1,
+          "titulo": "Dobla y marca la tela",
+          "imagen": "haori-doblar-tela.jpeg",
+          "descripcion": "Dobla la tela por la mitad y nuevamente por la mitad. Desde la esquina del doblez, marca la abertura del cuello: hacia un lado, una sexta parte del contorno del cuello más un centímetro, y hacia abajo, dos centímetros. Une las marcas con una curva y recorta."
+        },
+        {
+          "paso": 2,
+          "titulo": "Traza el cuerpo y las mangas",
+          "imagen": "haori-trazar-prenda.jpeg",
+          "descripcion": "Desde el punto inicial marca la mitad del ancho de espalda más diez centímetros y prolonga la línea hasta alcanzar el largo deseado. Define el ancho de las mangas, marca sus líneas y une los extremos con una curva."
+        },
+        {
+          "paso": 3,
+          "titulo": "Corta y abre la prenda",
+          "imagen": "haori-cortar-prenda.jpeg",
+          "descripcion": "Recorta el contorno siguiendo las marcas. Realiza piquetes en las mitades y despliega la tela. Marca la abertura frontal y corta únicamente la capa superior."
+        },
+        {
+          "paso": 4,
+          "titulo": "Cose los costados y los dobladillos",
+          "imagen": "haori-coser-costados.jpeg",
+          "descripcion": "Cose los costados de la prenda; puedes utilizar una costura francesa si conoces esta técnica. Después realiza los dobladillos de las mangas y de la parte inferior."
+        },
+        {
+          "paso": 5,
+          "titulo": "Confecciona la banda del cuello",
+          "imagen": "haori-confeccionar-banda.jpeg",
+          "descripcion": "Mide el contorno del cuello y añade dos centímetros para las costuras. Corta una banda de aproximadamente catorce centímetros de ancho, dóblala y plánchala."
+        },
+        {
+          "paso": 6,
+          "titulo": "Coloca la banda y termina la prenda",
+          "imagen": "haori-colocar-banda.jpeg",
+          "descripcion": "Une la banda a la abertura del cuello mediante costuras, asegurando correctamente los extremos. Para finalizar, puedes añadir botones o cordones decorativos."
+        }
+      ],
+      "recomendaciones": [
+        "Este proyecto requiere conocimientos básicos de costura y manejo de máquina de coser.",
+        "Mide cuidadosamente antes de cortar la tela y comprueba las dimensiones de la prenda.",
+        "Plancha los dobleces y las costuras para facilitar el armado y mejorar el acabado.",
+        "Puedes utilizar una costura francesa en los costados si ya conoces esta técnica."
+      ],
+      "fuente": {
+        "plataforma": "TikTok",
+        "creador": "@pattern_lab_byvaleria",
+        "url": "https://vt.tiktok.com/ZSsqDrWqr/"
+      },
+      "destacado": false
+    },
+    {
+      "slug": "dar-realismo-vendas-cosplay",
+      "titulo": "Cómo dar volumen y realismo a unas vendas para cosplay",
+      "categoria": "accesorios",
+      "dificultad": "principiante",
+      "imagen": "vendas-realistas-portada.jpeg",
+      "descripcion": "Aprende a dar una apariencia más realista y tridimensional a unas vendas utilizando sombras de maquillaje en tonos café y negro. Es una solución sencilla y temporal para complementar la caracterización de un personaje.",
+      "materiales": [
+        "Vendas o gasa",
+        "Sombras de maquillaje en diferentes tonos café",
+        "Una pequeña cantidad de sombra negra",
+        "Brocha de punta redonda"
+      ],
+      "procedimiento": [
+        {
+          "paso": 1,
+          "titulo": "Prepara los tonos",
+          "imagen": "vendas-preparar-sombras.jpeg",
+          "descripcion": "Mezcla diferentes tonos de sombra café y agrega una cantidad muy pequeña de sombra negra para conseguir un tono más profundo."
+        },
+        {
+          "paso": 2,
+          "titulo": "Aplica sombra en los bordes",
+          "imagen": "vendas-aplicar-sombras.jpeg",
+          "descripcion": "Con la brocha, aplica la mezcla de sombras sobre uno de los bordes de la venda. Repite el procedimiento en el borde opuesto para crear un efecto de volumen."
+        },
+        {
+          "paso": 3,
+          "titulo": "Difumina el maquillaje",
+          "imagen": "vendas-difuminar-sombras.jpeg",
+          "descripcion": "Difumina cuidadosamente la sombra en ambos bordes para que el color se integre con la tela y no queden marcas demasiado evidentes."
+        },
+        {
+          "paso": 4,
+          "titulo": "Comprueba el efecto tridimensional",
+          "imagen": "vendas-efecto-relieve.jpeg",
+          "descripcion": "Observa cómo el sombreado de ambos lados crea la ilusión de que la parte central de la venda sobresale y tiene mayor volumen."
+        },
+        {
+          "paso": 5,
+          "titulo": "Coloca las vendas",
+          "imagen": "vendas-resultado-brazo.jpeg",
+          "descripcion": "Envuelve el brazo y acomoda las vendas formando el patrón que prefieras. Comprueba que el sombreado produzca una apariencia de relieve."
+        }
+      ],
+      "recomendaciones": [
+        "Utiliza muy poca sombra negra para evitar que el resultado se vea demasiado oscuro.",
+        "Difumina bien el maquillaje para conseguir una transición natural entre los tonos.",
+        "Ten en cuenta que el efecto es temporal: la tela absorbente puede retener el maquillaje y hacer que pierda intensidad con el uso."
+      ],
+      "fuente": {
+        "plataforma": "TikTok",
+        "creador": "@kmkz.grl",
+        "url": "https://vt.tiktok.com/ZSsqAak66/"
+      },
+      "destacado": false
+    },
+    {
+      "slug": "maquillaje-jinshi-cosplay",
+      "titulo": "Cómo recrear el maquillaje de Jinshi para cosplay",
+      "categoria": "maquillaje",
+      "dificultad": "intermedio",
+      "imagen": "maquillaje-jinshi-portada.jpeg",
+      "descripcion": "Aprende a recrear un maquillaje inspirado en Jinshi, personaje de El diario de la boticaria. El tutorial combina preparación de la piel, contorno, iluminación y detalles en ojos, cejas y labios para adaptar los rasgos al personaje.",
+      "materiales": [
+        "Primer",
+        "Corrector y base de maquillaje",
+        "Esponja de maquillaje",
+        "Polvo traslúcido",
+        "Sombras en tonos café, morado y beige",
+        "Delineador",
+        "Rubor e iluminador",
+        "Productos para labios en tonos coral y café",
+        "Brochas de maquillaje"
+      ],
+      "procedimiento": [
+        {
+          "paso": 1,
+          "titulo": "Prepara y unifica la piel",
+          "imagen": "jinshi-preparar-piel.jpeg",
+          "descripcion": "Después de preparar la piel, aplica primer, corrector y base. Difumina con una esponja hidratada, extendiendo el producto hacia el cuello. Sella bien con polvo traslúcido."
+        },
+        {
+          "paso": 2,
+          "titulo": "Define el rostro",
+          "imagen": "jinshi-contorno-rostro.jpeg",
+          "descripcion": "Utiliza sombras en tonos café para realizar el contorno de acuerdo con las facciones del personaje. Trabaja especialmente la nariz, los labios, los ojos y el cuello, buscando un acabado natural."
+        },
+        {
+          "paso": 3,
+          "titulo": "Aplica iluminación",
+          "imagen": "jinshi-iluminacion-rostro.jpeg",
+          "descripcion": "Aplica un tono beige claro en los puntos de iluminación del rostro. Deja reposar el exceso de producto durante unos instantes y retíralo suavemente."
+        },
+        {
+          "paso": 4,
+          "titulo": "Maquilla las cejas y los ojos",
+          "imagen": "jinshi-cejas-ojos.jpeg",
+          "descripcion": "Combina sombras moradas y café para crear cejas delgadas y rectas. Define los ojos con tonos café, un delineado inferior fino y una sombra más oscura en las esquinas para aportar profundidad."
+        },
+        {
+          "paso": 5,
+          "titulo": "Añade rubor y termina los labios",
+          "imagen": "jinshi-rubor-labios.jpeg",
+          "descripcion": "Aplica rubor en un tono café medio y un toque rosado. Añade iluminador y termina los labios con un tono coral, utilizando un color más oscuro para darles profundidad."
+        }
+      ],
+      "recomendaciones": [
+        "Este maquillaje requiere cierta experiencia previa con productos y técnicas de maquillaje.",
+        "Adapta el contorno a las facciones del personaje en lugar de aplicar las mismas líneas en todos los rostros.",
+        "Difumina los productos para evitar cortes de color demasiado marcados.",
+        "Puedes ajustar la intensidad de las sombras y los tonos según tus facciones y los materiales disponibles."
+      ],
+      "fuente": {
+        "plataforma": "TikTok",
+        "creador": "@tuticos_",
+        "url": "https://vt.tiktok.com/ZSsqUrP9V/"
+      },
+      "destacado": true
+    },
+    {
+      "slug": "transformar-botines-en-botas-largas",
+      "titulo": "Cómo transformar unos botines en botas largas",
+      "categoria": "calzado",
+      "dificultad": "intermedio",
+      "imagen": "botas-largas-portada.jpeg",
+      "descripcion": "Aprende a transformar unos botines comunes en botas largas para cosplay mediante una cubierta de tela elástica. Utilizarás los botines como base y crearás un molde ajustado a la pierna para confeccionar las extensiones.",
+      "materiales": [
+        "Un par de botines",
+        "Tela elástica tipo vinil piel",
+        "Plástico de cocina",
+        "Masking tape o cinta de enmascarar",
+        "Tijeras",
+        "Máquina de coser e hilo",
+        "Elástico",
+        "Aguja e hilo para hilvanar",
+        "Silicona"
+      ],
+      "procedimiento": [
+        {
+          "paso": 1,
+          "titulo": "Protege los botines y crea el molde",
+          "imagen": "botas-molde-proteccion.jpeg",
+          "descripcion": "Protege los botines con plástico y cúbrelos con cinta de enmascarar, dejando libre la suela. Continúa cubriendo la pierna hasta alcanzar la altura deseada. Protege también la piel con plástico de cocina."
+        },
+        {
+          "paso": 2,
+          "titulo": "Retira y corta el molde",
+          "imagen": "botas-molde-corte.jpeg",
+          "descripcion": "Corta cuidadosamente el molde por la mitad para retirarlo sin deformarlo. Separa también la parte correspondiente al tacón y divide el molde por la parte posterior."
+        },
+        {
+          "paso": 3,
+          "titulo": "Corta y cose la tela",
+          "imagen": "botas-tela-corte-costura.jpeg",
+          "descripcion": "Coloca las piezas del molde sobre la tela, marca su contorno y corta dejando aproximadamente dos centímetros de margen de costura. Enfrenta los derechos de la tela y cose los bordes, probando la pieza para ajustar el ancho."
+        },
+        {
+          "paso": 4,
+          "titulo": "Añade los elásticos",
+          "imagen": "botas-colocar-elasticos.jpeg",
+          "descripcion": "Cose un elástico en la parte superior para evitar que la bota se baje. Dobla la tela hacia dentro para ocultar la costura. Coloca otro elástico en la parte inferior para ajustar la cubierta al botín."
+        },
+        {
+          "paso": 5,
+          "titulo": "Ajusta la cubierta al botín",
+          "imagen": "botas-ajustar-botin.jpeg",
+          "descripcion": "Introduce el botín en la cubierta y acomoda la tela. Hilvana la punta, tira del hilo para fruncirla y ajustarla al calzado. Asegura la tela a la suela con unas gotas de silicona y repite el proceso con el otro pie."
+        }
+      ],
+      "recomendaciones": [
+        "Protege la piel con plástico de cocina antes de colocar la cinta para crear el molde.",
+        "Utiliza una tela elástica para facilitar el ajuste sobre el botín y la pierna.",
+        "Prueba la cubierta durante la confección para corregir el ancho antes de terminar las costuras.",
+        "Ten cuidado al cortar el molde y al trabajar cerca de la pierna."
+      ],
+      "fuente": {
+        "plataforma": "TikTok",
+        "creador": "@karlahqu",
+        "url": "https://vt.tiktok.com/ZSsqyMoV3/"
+      },
+      "destacado": false
+    },
+    {
+      "slug": "crear-lanza-carton-cosplay-maki-zenin",
+      "titulo": "Cómo crear una lanza de cartón para cosplay",
+      "categoria": "utileria",
+      "dificultad": "principiante",
+      "imagen": "lanza-maki-portada.jpeg",
+      "descripcion": "Aprende a construir una lanza para cosplay utilizando cartón, una extensión de madera y materiales de acabado. El proyecto permite crear una pieza decorativa con apariencia metálica y detalles personalizados.",
+      "materiales": [
+        "Cartón",
+        "Pegamento fuerte",
+        "Extensión de aproximadamente dos metros para el mango",
+        "Palo de madera para el adaptador",
+        "Lija",
+        "Pintura en aerosol color cromo",
+        "Pintura color chocolate",
+        "Pintura negra y dorada",
+        "Esmalte negro",
+        "Collar o cadena decorativa",
+        "Franela roja",
+        "Pistola de silicona"
+      ],
+      "procedimiento": [
+        {
+          "paso": 1,
+          "titulo": "Diseña y arma la punta de la lanza",
+          "imagen": "lanza-disenar-punta.jpeg",
+          "descripcion": "Dibuja la forma de la punta de la lanza sobre el cartón y divídela en tres piezas. Recorta las partes y pégalas cuidadosamente para conseguir una estructura gruesa y firme."
+        },
+        {
+          "paso": 2,
+          "titulo": "Prepara el mango y el adaptador",
+          "imagen": "lanza-ensamblar-mango.jpeg",
+          "descripcion": "Utiliza una extensión de aproximadamente dos metros como mango. Coloca un palo de madera entre la punta de cartón y la extensión para ajustar ambas piezas a presión."
+        },
+        {
+          "paso": 3,
+          "titulo": "Pinta la punta de la lanza",
+          "imagen": "lanza-pintar-punta.jpeg",
+          "descripcion": "Aplica pintura en aerosol color cromo sobre el filo para simular un acabado metálico. Añade los detalles oscuros con lápiz de color y esmalte negro."
+        },
+        {
+          "paso": 4,
+          "titulo": "Lija y pinta el mango",
+          "imagen": "lanza-pintar-mango.jpeg",
+          "descripcion": "Lija la superficie de la extensión para favorecer la adherencia de la pintura. Después aplica pintura color chocolate para conseguir una apariencia similar a la madera. Pinta también el adaptador y los detalles que correspondan."
+        },
+        {
+          "paso": 5,
+          "titulo": "Añade los detalles decorativos",
+          "imagen": "lanza-detalles-finales.jpeg",
+          "descripcion": "Pega una cadena o collar decorativo en el extremo de la extensión y añade una tira de tela roja. Comprueba que todas las piezas estén bien sujetas y deja secar la pintura antes de manipular la lanza."
+        }
+      ],
+      "recomendaciones": [
+        "Planifica las dimensiones de la punta y comprueba que encajen con el mango antes de pegar las piezas.",
+        "Deja secar completamente los adhesivos y las pinturas antes de continuar con el armado.",
+        "Trabaja en un espacio ventilado cuando utilices pintura en aerosol y sigue las indicaciones del fabricante.",
+        "Comprueba que la punta y los elementos decorativos estén bien sujetos antes de transportar el accesorio."
+      ],
+      "fuente": {
+        "plataforma": "TikTok",
+        "creador": "@morisummercos",
+        "url": "https://vt.tiktok.com/ZSsqfdDVK/"
+      },
+      "destacado": false
+    }
+  ]
+}

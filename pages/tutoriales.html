@@ -1,0 +1,299 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutoriales | COSPACE</title>
+
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+
+<body class="home-page tutoriales-page">
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <div class="home-header__left">
+
+            <button
+                class="menu-toggle"
+                type="button"
+                aria-label="Abrir menú de navegación"
+                aria-expanded="false"
+                aria-controls="menu-principal"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <a class="site-header__brand" href="inicio.html">
+                COSPACE
+            </a>
+
+        </div>
+
+        <nav class="menu-panel" id="menu-principal"
+            aria-label="Menú principal" hidden>
+
+            <a class="menu-panel__home" href="inicio.html">
+                Inicio
+            </a>
+
+            <div class="menu-panel__categories">
+
+                <p class="menu-panel__heading">Categorías</p>
+
+                <a class="menu-link menu-link--tutoriales" href="tutoriales.html">
+                    Tutoriales
+                </a>
+
+                <a class="menu-link menu-link--personajes" href="personajes.html">
+                    Personajes
+                </a>
+
+                <a class="menu-link menu-link--tiendas" href="tiendas.html">
+                    Tiendas y Cosmakers
+                </a>
+
+            </div>
+
+        </nav>
+
+        <div class="home-header__profile">
+
+            <a class="icon-button" href="perfil.html" aria-label="Mi perfil">
+                <img src="../assets/icons/circle-user-round.svg" alt="">
+            </a>
+
+            <button class="icon-button" type="button" aria-label="Abrir menú de perfil">
+                <img src="../assets/icons/chevron-down.svg" alt="">
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- Contenido principal -->
+    <main class="tutoriales-main">
+
+        <!-- Presentación -->
+        <section class="tutoriales-intro">
+
+            <h3>Tutoriales</h3>
+
+            <p>
+                Aprende nuevas técnicas y descubre cómo crear, adaptar
+                y personalizar elementos para tus cosplays.
+            </p>
+
+        </section>
+
+
+        <!-- Búsqueda y filtros -->
+        <section class="tutoriales-tools">
+
+            <!-- Buscador -->
+            <div class="tutoriales-search">
+
+                <h4>Buscar tutoriales</h4>
+
+                <div class="tutoriales-search__field">
+
+                    <img src="../assets/icons/search.svg" alt="">
+
+                    <input
+                        type="search"
+                        id="buscar-tutorial"
+                        placeholder="Buscar"
+                        aria-label="Buscar tutoriales"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <!-- Filtros por dificultad -->
+            <div class="tutoriales-filters">
+
+                <div class="tutoriales-filters__header">
+
+                    <h4>Filtrar por dificultad</h4>
+
+                    <button
+                        class="btn btn--purple"
+                        id="limpiar-filtros"
+                        type="button"
+                    >
+                        Limpiar filtros
+                    </button>
+
+                </div>
+
+                <div class="tutoriales-filters__options">
+
+                    <button class="filter-button" type="button" data-difficulty="principiante">
+                        Principiante
+                    </button>
+
+                    <button class="filter-button" type="button" data-difficulty="intermedio">
+                        Intermedio
+                    </button>
+
+                    <button class="filter-button" type="button" data-difficulty="avanzado">
+                        Avanzado
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Explorar categorías -->
+        <section class="tutoriales-categories">
+
+            <h4>Explorar las categorías</h4>
+
+            <div class="tutoriales-categories__grid">
+
+                <a class="category-card" href="categoria-tutoriales.html?categoria=pelucas">
+
+                    <div class="category-card__icon">
+                        <img src="../assets/icons/scissors.svg" alt="">
+                    </div>
+
+                    <div class="category-card__content">
+                        <h3>Pelucas</h3>
+                        <p>Cuidado, corte y estilizado</p>
+                    </div>
+
+                </a>
+
+
+                <a class="category-card" href="categoria-tutoriales.html?categoria=prendas">
+
+                    <div class="category-card__icon">
+                        <img src="../assets/icons/shirt.svg" alt="">
+                    </div>
+
+                    <div class="category-card__content">
+                        <h3>Prendas</h3>
+                        <p>Creación, adaptación y confección</p>
+                    </div>
+
+                </a>
+
+
+                <a class="category-card" href="categoria-tutoriales.html?categoria=accesorios">
+
+                    <div class="category-card__icon">
+                        <img src="../assets/icons/venetian-mask.svg" alt="">
+                    </div>
+
+                    <div class="category-card__content">
+                        <h3>Accesorios</h3>
+                        <p>Detalles y complementos para tu cosplay</p>
+                    </div>
+
+                </a>
+
+
+                <a class="category-card" href="categoria-tutoriales.html?categoria=maquillaje">
+
+                    <div class="category-card__icon">
+                        <img src="../assets/icons/brush.svg" alt="">
+                    </div>
+
+                    <div class="category-card__content">
+                        <h3>Maquillaje</h3>
+                        <p>Técnicas, caracterización y efectos</p>
+                    </div>
+
+                </a>
+
+
+                <a class="category-card" href="categoria-tutoriales.html?categoria=utileria">
+
+                    <div class="category-card__icon">
+                        <img src="../assets/icons/bow-arrow.svg" alt="">
+                    </div>
+
+                    <div class="category-card__content">
+                        <h3>Utilería</h3>
+                        <p>Creación de objetos y accesorios</p>
+                    </div>
+
+                </a>
+
+
+                <a class="category-card" href="categoria-tutoriales.html?categoria=calzado">
+
+                    <div class="category-card__icon">
+                        <img src="../assets/icons/footprints.svg" alt="">
+                    </div>
+
+                    <div class="category-card__content">
+                        <h3>Calzado</h3>
+                        <p>Adaptación y personalización</p>
+                    </div>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Tutoriales destacados -->
+        <section class="tutoriales-featured">
+
+            <h4>Tutoriales destacados</h4>
+
+            <div class="tutoriales-featured__grid" id="tutoriales-lista">
+                <!-- Las tarjetas se cargarán desde tutoriales.json -->
+            </div>
+
+        </section>
+
+
+        <!-- Plantilla de las tarjetas de tutoriales -->
+        <template id="tutorial-template">
+
+            <article class="tutorial-card">
+
+                <div class="tutorial-card__image-container">
+                    <img class="tutorial-card__image" src="" alt="">
+                </div>
+
+                <div class="tutorial-card__content">
+
+                    <h3 class="tutorial-card__title"></h3>
+
+                    <p class="tutorial-card__details"></p>
+
+                    <a class="btn btn--purple tutorial-card__more" href="#">
+                        Ver tutorial
+                        <img src="../assets/icons/circle-arrow-right.svg" alt="">
+                    </a>
+
+                </div>
+
+            </article>
+
+        </template>
+
+    </main>
+
+
+    <script src="../js/menu.js"></script>
+    <script src="../js/tutoriales.js"></script>
+
+
+
+</body>
+</html>
